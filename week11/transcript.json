@@ -1,0 +1,1980 @@
+[
+  {
+    "start": 0,
+    "end": 5.58,
+    "text": "2026到2027学年度上学期六年级英语学科晨读单11。",
+    "words": [
+      {
+        "start": 0,
+        "end": 0.34,
+        "word": "20"
+      },
+      {
+        "start": 0.34,
+        "end": 0.62,
+        "word": "26"
+      },
+      {
+        "start": 0.62,
+        "end": 0.84,
+        "word": "到"
+      },
+      {
+        "start": 0.84,
+        "end": 1.06,
+        "word": "20"
+      },
+      {
+        "start": 1.06,
+        "end": 1.38,
+        "word": "27"
+      },
+      {
+        "start": 1.38,
+        "end": 1.62,
+        "word": "学"
+      },
+      {
+        "start": 1.62,
+        "end": 1.78,
+        "word": "年"
+      },
+      {
+        "start": 1.78,
+        "end": 1.98,
+        "word": "度"
+      },
+      {
+        "start": 1.98,
+        "end": 2.26,
+        "word": "上"
+      },
+      {
+        "start": 2.26,
+        "end": 2.44,
+        "word": "学"
+      },
+      {
+        "start": 2.44,
+        "end": 2.68,
+        "word": "期"
+      },
+      {
+        "start": 2.68,
+        "end": 3.16,
+        "word": "六"
+      },
+      {
+        "start": 3.16,
+        "end": 3.34,
+        "word": "年"
+      },
+      {
+        "start": 3.34,
+        "end": 3.5,
+        "word": "级"
+      },
+      {
+        "start": 3.5,
+        "end": 3.72,
+        "word": "英"
+      },
+      {
+        "start": 3.72,
+        "end": 3.9,
+        "word": "语"
+      },
+      {
+        "start": 3.9,
+        "end": 4.04,
+        "word": "学"
+      },
+      {
+        "start": 4.04,
+        "end": 4.28,
+        "word": "科"
+      },
+      {
+        "start": 4.28,
+        "end": 4.62,
+        "word": "晨"
+      },
+      {
+        "start": 4.62,
+        "end": 4.76,
+        "word": "读"
+      },
+      {
+        "start": 4.76,
+        "end": 4.96,
+        "word": "单"
+      },
+      {
+        "start": 4.96,
+        "end": 5.48,
+        "word": "11。"
+      }
+    ]
+  },
+  {
+    "start": 5.96,
+    "end": 6.96,
+    "text": "一、单词",
+    "words": []
+  },
+  {
+    "start": 7.05,
+    "end": 8.08,
+    "text": "Suitcase",
+    "words": [
+      {
+        "start": 7.09,
+        "end": 7.98,
+        "word": "Suitcase"
+      }
+    ]
+  },
+  {
+    "start": 8.97,
+    "end": 9.71,
+    "text": "Mouse",
+    "words": [
+      {
+        "start": 9.01,
+        "end": 9.61,
+        "word": "Mouse"
+      }
+    ]
+  },
+  {
+    "start": 10.72,
+    "end": 11.44,
+    "text": "Stubborn",
+    "words": [
+      {
+        "start": 10.76,
+        "end": 11.34,
+        "word": "Stubborn"
+      }
+    ]
+  },
+  {
+    "start": 12.21,
+    "end": 12.89,
+    "text": "Cross",
+    "words": [
+      {
+        "start": 12.25,
+        "end": 12.79,
+        "word": "Cross"
+      }
+    ]
+  },
+  {
+    "start": 13.63,
+    "end": 14.37,
+    "text": "Below",
+    "words": [
+      {
+        "start": 13.67,
+        "end": 14.27,
+        "word": "Below"
+      }
+    ]
+  },
+  {
+    "start": 15.78,
+    "end": 16.69,
+    "text": "Until",
+    "words": [
+      {
+        "start": 15.82,
+        "end": 16.59,
+        "word": "Until"
+      }
+    ]
+  },
+  {
+    "start": 17.4,
+    "end": 18.5,
+    "text": "二、词组",
+    "words": []
+  },
+  {
+    "start": 18.74,
+    "end": 20.18,
+    "text": "For a long time.",
+    "words": [
+      {
+        "start": 18.78,
+        "end": 19.14,
+        "word": "For"
+      },
+      {
+        "start": 19.14,
+        "end": 19.38,
+        "word": " a"
+      },
+      {
+        "start": 19.38,
+        "end": 19.64,
+        "word": " long"
+      },
+      {
+        "start": 19.64,
+        "end": 20.08,
+        "word": " time."
+      }
+    ]
+  },
+  {
+    "start": 21.48,
+    "end": 22.96,
+    "text": "Get tired.",
+    "words": [
+      {
+        "start": 21.52,
+        "end": 22.2,
+        "word": "Get"
+      },
+      {
+        "start": 22.2,
+        "end": 22.86,
+        "word": " tired."
+      }
+    ]
+  },
+  {
+    "start": 23.96,
+    "end": 25.22,
+    "text": "Move to.",
+    "words": [
+      {
+        "start": 24.0,
+        "end": 24.8,
+        "word": "Move"
+      },
+      {
+        "start": 24.8,
+        "end": 25.12,
+        "word": " to."
+      }
+    ]
+  },
+  {
+    "start": 26.54,
+    "end": 28.28,
+    "text": "At the same time.",
+    "words": [
+      {
+        "start": 26.58,
+        "end": 27.2,
+        "word": "At"
+      },
+      {
+        "start": 27.2,
+        "end": 27.36,
+        "word": " the"
+      },
+      {
+        "start": 27.36,
+        "end": 27.7,
+        "word": " same"
+      },
+      {
+        "start": 27.7,
+        "end": 28.18,
+        "word": " time."
+      }
+    ]
+  },
+  {
+    "start": 29.96,
+    "end": 31.66,
+    "text": "With the same force",
+    "words": [
+      {
+        "start": 30.0,
+        "end": 30.3,
+        "word": " With"
+      },
+      {
+        "start": 30.3,
+        "end": 30.6,
+        "word": " the"
+      },
+      {
+        "start": 30.6,
+        "end": 30.98,
+        "word": " same"
+      },
+      {
+        "start": 30.98,
+        "end": 31.56,
+        "word": " force"
+      }
+    ]
+  },
+  {
+    "start": 32.88,
+    "end": 34.24,
+    "text": "Fall into",
+    "words": [
+      {
+        "start": 32.92,
+        "end": 33.56,
+        "word": " Fall"
+      },
+      {
+        "start": 33.56,
+        "end": 34.14,
+        "word": " into"
+      }
+    ]
+  },
+  {
+    "start": 35.22,
+    "end": 37.62,
+    "text": "Get out of",
+    "words": [
+      {
+        "start": 35.26,
+        "end": 35.9,
+        "word": " Get"
+      },
+      {
+        "start": 35.9,
+        "end": 36.28,
+        "word": " out"
+      },
+      {
+        "start": 36.28,
+        "end": 37.52,
+        "word": " of"
+      }
+    ]
+  },
+  {
+    "start": 38.28,
+    "end": 39.5,
+    "text": "三、句子",
+    "words": []
+  },
+  {
+    "start": 39.46,
+    "end": 43.2,
+    "text": "1. we use it when we go on holiday.",
+    "words": [
+      {
+        "start": 39.5,
+        "end": 40.34,
+        "word": " 1."
+      },
+      {
+        "start": 40.84,
+        "end": 41.12,
+        "word": " we"
+      },
+      {
+        "start": 41.12,
+        "end": 41.44,
+        "word": " use"
+      },
+      {
+        "start": 41.44,
+        "end": 41.64,
+        "word": " it"
+      },
+      {
+        "start": 41.64,
+        "end": 41.94,
+        "word": " when"
+      },
+      {
+        "start": 41.94,
+        "end": 42.14,
+        "word": " we"
+      },
+      {
+        "start": 42.14,
+        "end": 42.36,
+        "word": " go"
+      },
+      {
+        "start": 42.36,
+        "end": 42.64,
+        "word": " on"
+      },
+      {
+        "start": 42.64,
+        "end": 43.2,
+        "word": " holiday."
+      }
+    ],
+    "note": "holiday：此处读音有歧义，请对照原晨读单确认。",
+    "uncertain": [
+      "holiday"
+    ]
+  },
+  {
+    "start": 43.16,
+    "end": 45.02,
+    "text": "It can be heavy",
+    "words": [
+      {
+        "start": 43.2,
+        "end": 44.0,
+        "word": " It"
+      },
+      {
+        "start": 44.0,
+        "end": 44.22,
+        "word": " can"
+      },
+      {
+        "start": 44.22,
+        "end": 44.44,
+        "word": " be"
+      },
+      {
+        "start": 44.44,
+        "end": 44.92,
+        "word": " heavy"
+      }
+    ]
+  },
+  {
+    "start": 45.42,
+    "end": 46.72,
+    "text": "We often pull it",
+    "words": [
+      {
+        "start": 45.46,
+        "end": 45.78,
+        "word": " We"
+      },
+      {
+        "start": 45.78,
+        "end": 46.1,
+        "word": " often"
+      },
+      {
+        "start": 46.1,
+        "end": 46.38,
+        "word": " pull"
+      },
+      {
+        "start": 46.38,
+        "end": 46.72,
+        "word": " it"
+      }
+    ]
+  },
+  {
+    "start": 46.68,
+    "end": 48.64,
+    "text": "It is a suitcase",
+    "words": [
+      {
+        "start": 46.72,
+        "end": 47.52,
+        "word": " It"
+      },
+      {
+        "start": 47.52,
+        "end": 47.72,
+        "word": " is"
+      },
+      {
+        "start": 47.72,
+        "end": 47.9,
+        "word": " a"
+      },
+      {
+        "start": 47.9,
+        "end": 48.54,
+        "word": " suitcase"
+      }
+    ]
+  },
+  {
+    "start": 56.74,
+    "end": 60.52,
+    "text": "2. We need it when we use a computer.",
+    "words": [
+      {
+        "start": 56.78,
+        "end": 57.46,
+        "word": "2."
+      },
+      {
+        "start": 57.82,
+        "end": 58.26,
+        "word": " We"
+      },
+      {
+        "start": 58.26,
+        "end": 58.48,
+        "word": " need"
+      },
+      {
+        "start": 58.48,
+        "end": 58.72,
+        "word": " it"
+      },
+      {
+        "start": 58.72,
+        "end": 59.0,
+        "word": " when"
+      },
+      {
+        "start": 59.0,
+        "end": 59.22,
+        "word": " we"
+      },
+      {
+        "start": 59.22,
+        "end": 59.62,
+        "word": " use"
+      },
+      {
+        "start": 59.62,
+        "end": 59.84,
+        "word": " a"
+      },
+      {
+        "start": 59.84,
+        "end": 60.42,
+        "word": " computer."
+      }
+    ]
+  },
+  {
+    "start": 60.76,
+    "end": 63.56,
+    "text": "It is also the name of an animal.",
+    "words": [
+      {
+        "start": 60.8,
+        "end": 61.24,
+        "word": " It"
+      },
+      {
+        "start": 61.24,
+        "end": 61.44,
+        "word": " is"
+      },
+      {
+        "start": 61.44,
+        "end": 61.84,
+        "word": " also"
+      },
+      {
+        "start": 61.84,
+        "end": 62.08,
+        "word": " the"
+      },
+      {
+        "start": 62.08,
+        "end": 62.36,
+        "word": " name"
+      },
+      {
+        "start": 62.36,
+        "end": 62.64,
+        "word": " of"
+      },
+      {
+        "start": 62.64,
+        "end": 62.88,
+        "word": " an"
+      },
+      {
+        "start": 62.88,
+        "end": 63.46,
+        "word": " animal."
+      }
+    ]
+  },
+  {
+    "start": 63.64,
+    "end": 64.94,
+    "text": "It is a mouse.",
+    "words": [
+      {
+        "start": 63.68,
+        "end": 63.98,
+        "word": " It"
+      },
+      {
+        "start": 63.98,
+        "end": 64.18,
+        "word": " is"
+      },
+      {
+        "start": 64.18,
+        "end": 64.38,
+        "word": " a"
+      },
+      {
+        "start": 64.38,
+        "end": 64.84,
+        "word": " mouse."
+      }
+    ]
+  },
+  {
+    "start": 70.46,
+    "end": 75.1,
+    "text": "3. When we use a bigger force, we can jump higher.",
+    "words": [
+      {
+        "start": 70.5,
+        "end": 71.18,
+        "word": "3."
+      },
+      {
+        "start": 71.64,
+        "end": 72.1,
+        "word": " When"
+      },
+      {
+        "start": 72.1,
+        "end": 72.28,
+        "word": " we"
+      },
+      {
+        "start": 72.28,
+        "end": 72.62,
+        "word": " use"
+      },
+      {
+        "start": 72.62,
+        "end": 72.82,
+        "word": " a"
+      },
+      {
+        "start": 72.82,
+        "end": 73.2,
+        "word": " bigger"
+      },
+      {
+        "start": 73.2,
+        "end": 73.6,
+        "word": " force,"
+      },
+      {
+        "start": 73.82,
+        "end": 74.02,
+        "word": " we"
+      },
+      {
+        "start": 74.02,
+        "end": 74.22,
+        "word": " can"
+      },
+      {
+        "start": 74.22,
+        "end": 74.56,
+        "word": " jump"
+      },
+      {
+        "start": 74.56,
+        "end": 75.0,
+        "word": " higher."
+      }
+    ]
+  },
+  {
+    "start": 79.16,
+    "end": 84.68,
+    "text": "4. One day they saw a small piece of the greenest grass.",
+    "words": [
+      {
+        "start": 79.2,
+        "end": 79.96,
+        "word": "4."
+      },
+      {
+        "start": 80.24,
+        "end": 80.58,
+        "word": " One"
+      },
+      {
+        "start": 80.58,
+        "end": 80.9,
+        "word": " day"
+      },
+      {
+        "start": 80.9,
+        "end": 81.4,
+        "word": " they"
+      },
+      {
+        "start": 81.4,
+        "end": 81.72,
+        "word": " saw"
+      },
+      {
+        "start": 81.72,
+        "end": 81.94,
+        "word": " a"
+      },
+      {
+        "start": 81.94,
+        "end": 82.3,
+        "word": " small"
+      },
+      {
+        "start": 82.3,
+        "end": 82.64,
+        "word": " piece"
+      },
+      {
+        "start": 82.64,
+        "end": 83.0,
+        "word": " of"
+      },
+      {
+        "start": 83.0,
+        "end": 83.26,
+        "word": " the"
+      },
+      {
+        "start": 83.26,
+        "end": 83.98,
+        "word": " greenest"
+      },
+      {
+        "start": 83.98,
+        "end": 84.58,
+        "word": " grass."
+      }
+    ]
+  },
+  {
+    "start": 92.74,
+    "end": 101.72,
+    "text": "5. Every day Brown Goat crossed a small bridge to drink the coldest water on Vast Mountain.",
+    "words": [
+      {
+        "start": 92.78,
+        "end": 93.54,
+        "word": "5."
+      },
+      {
+        "start": 94.46,
+        "end": 94.86,
+        "word": " Every"
+      },
+      {
+        "start": 94.86,
+        "end": 95.2,
+        "word": " day"
+      },
+      {
+        "start": 95.2,
+        "end": 95.64,
+        "word": " Brown"
+      },
+      {
+        "start": 95.64,
+        "end": 96.04,
+        "word": " Goat"
+      },
+      {
+        "start": 96.04,
+        "end": 96.66,
+        "word": " crossed"
+      },
+      {
+        "start": 96.66,
+        "end": 96.98,
+        "word": " a"
+      },
+      {
+        "start": 96.98,
+        "end": 97.3,
+        "word": " small"
+      },
+      {
+        "start": 97.3,
+        "end": 97.92,
+        "word": " bridge"
+      },
+      {
+        "start": 97.92,
+        "end": 98.34,
+        "word": " to"
+      },
+      {
+        "start": 98.34,
+        "end": 98.68,
+        "word": " drink"
+      },
+      {
+        "start": 98.68,
+        "end": 98.92,
+        "word": " the"
+      },
+      {
+        "start": 98.92,
+        "end": 99.5,
+        "word": " coldest"
+      },
+      {
+        "start": 99.5,
+        "end": 99.98,
+        "word": " water"
+      },
+      {
+        "start": 99.98,
+        "end": 100.46,
+        "word": " on"
+      },
+      {
+        "start": 100.46,
+        "end": 100.96,
+        "word": " Vast"
+      },
+      {
+        "start": 100.96,
+        "end": 101.62,
+        "word": " Mountain."
+      }
+    ],
+    "note": "Vast：此处可能为地名，需对照原晨读单核对。",
+    "uncertain": [
+      "Vast"
+    ]
+  },
+  {
+    "start": 111.52,
+    "end": 117.26,
+    "text": "6. One day, both goats were on the bridge at the same time.",
+    "words": [
+      {
+        "start": 111.56,
+        "end": 112.28,
+        "word": "6."
+      },
+      {
+        "start": 112.58,
+        "end": 112.9,
+        "word": " One"
+      },
+      {
+        "start": 112.9,
+        "end": 113.24,
+        "word": " day,"
+      },
+      {
+        "start": 113.48,
+        "end": 113.84,
+        "word": " both"
+      },
+      {
+        "start": 113.84,
+        "end": 114.24,
+        "word": " goats"
+      },
+      {
+        "start": 114.24,
+        "end": 114.6,
+        "word": " were"
+      },
+      {
+        "start": 114.6,
+        "end": 114.92,
+        "word": " on"
+      },
+      {
+        "start": 114.92,
+        "end": 115.12,
+        "word": " the"
+      },
+      {
+        "start": 115.12,
+        "end": 115.74,
+        "word": " bridge"
+      },
+      {
+        "start": 115.74,
+        "end": 116.06,
+        "word": " at"
+      },
+      {
+        "start": 116.06,
+        "end": 116.26,
+        "word": " the"
+      },
+      {
+        "start": 116.26,
+        "end": 116.64,
+        "word": " same"
+      },
+      {
+        "start": 116.64,
+        "end": 117.16,
+        "word": " time."
+      }
+    ]
+  },
+  {
+    "start": 121.92,
+    "end": 126.18,
+    "text": "7. They push each other with the same force.",
+    "words": [
+      {
+        "start": 121.96,
+        "end": 122.68,
+        "word": "7."
+      },
+      {
+        "start": 123.1,
+        "end": 123.38,
+        "word": " They"
+      },
+      {
+        "start": 123.38,
+        "end": 123.82,
+        "word": " push"
+      },
+      {
+        "start": 123.82,
+        "end": 124.14,
+        "word": " each"
+      },
+      {
+        "start": 124.14,
+        "end": 124.46,
+        "word": " other"
+      },
+      {
+        "start": 124.46,
+        "end": 124.82,
+        "word": " with"
+      },
+      {
+        "start": 124.82,
+        "end": 125.06,
+        "word": " the"
+      },
+      {
+        "start": 125.06,
+        "end": 125.44,
+        "word": " same"
+      },
+      {
+        "start": 125.44,
+        "end": 126.08,
+        "word": " force."
+      }
+    ]
+  },
+  {
+    "start": 129.88,
+    "end": 131.34,
+    "text": "拓展词汇",
+    "words": [
+      {
+        "start": 129.92,
+        "end": 130.64,
+        "word": "拓"
+      },
+      {
+        "start": 130.64,
+        "end": 130.84,
+        "word": "展"
+      },
+      {
+        "start": 130.84,
+        "end": 131.02,
+        "word": "词"
+      },
+      {
+        "start": 131.02,
+        "end": 131.24,
+        "word": "汇"
+      }
+    ]
+  },
+  {
+    "start": 132.33,
+    "end": 133.29,
+    "text": "Object",
+    "words": [
+      {
+        "start": 132.37,
+        "end": 133.19,
+        "word": "Object"
+      }
+    ]
+  },
+  {
+    "start": 134.33,
+    "end": 135.15,
+    "text": "Offer",
+    "words": [
+      {
+        "start": 134.37,
+        "end": 135.05,
+        "word": "Offer"
+      }
+    ]
+  },
+  {
+    "start": 135.93,
+    "end": 136.8,
+    "text": "Often",
+    "words": [
+      {
+        "start": 135.97,
+        "end": 136.7,
+        "word": "Often"
+      }
+    ]
+  },
+  {
+    "start": 137.24,
+    "end": 138.24,
+    "text": "Olympic",
+    "words": [
+      {
+        "start": 137.28,
+        "end": 138.14,
+        "word": "Olympic"
+      }
+    ]
+  },
+  {
+    "start": 139.15,
+    "end": 139.96,
+    "text": "Operate",
+    "words": [
+      {
+        "start": 139.19,
+        "end": 139.86,
+        "word": "Operate"
+      }
+    ]
+  },
+  {
+    "start": 141.02,
+    "end": 142.08,
+    "text": "Opinion",
+    "words": [
+      {
+        "start": 141.06,
+        "end": 141.98,
+        "word": "Opinion"
+      }
+    ]
+  },
+  {
+    "start": 143.18,
+    "end": 144.02,
+    "text": "Opposite",
+    "words": [
+      {
+        "start": 143.22,
+        "end": 143.92,
+        "word": "Opposite"
+      }
+    ]
+  },
+  {
+    "start": 145.3,
+    "end": 146.1,
+    "text": "Order",
+    "words": [
+      {
+        "start": 145.34,
+        "end": 146.0,
+        "word": "Order"
+      }
+    ]
+  },
+  {
+    "start": 147.19,
+    "end": 148.29,
+    "text": "Organize",
+    "words": [
+      {
+        "start": 147.23,
+        "end": 148.19,
+        "word": "Organize"
+      }
+    ]
+  },
+  {
+    "start": 149.6,
+    "end": 150.33,
+    "text": "Oven",
+    "words": [
+      {
+        "start": 149.64,
+        "end": 150.23,
+        "word": "Oven"
+      }
+    ]
+  },
+  {
+    "start": 151.35,
+    "end": 152.16,
+    "text": "Pack",
+    "words": [
+      {
+        "start": 151.39,
+        "end": 152.06,
+        "word": "Pack"
+      }
+    ]
+  },
+  {
+    "start": 153.41,
+    "end": 154.18,
+    "text": "Packet",
+    "words": [
+      {
+        "start": 153.45,
+        "end": 154.08,
+        "word": "Packet"
+      }
+    ]
+  },
+  {
+    "start": 155.28,
+    "end": 156.26,
+    "text": "Paragraph",
+    "words": [
+      {
+        "start": 155.32,
+        "end": 156.16,
+        "word": "Paragraph"
+      }
+    ]
+  },
+  {
+    "start": 157.78,
+    "end": 158.7,
+    "text": "Partner",
+    "words": [
+      {
+        "start": 157.82,
+        "end": 158.6,
+        "word": "Partner"
+      }
+    ]
+  },
+  {
+    "start": 160.84,
+    "end": 166.48,
+    "text": "1. The child pointed at a strange object on the ground.",
+    "words": [
+      {
+        "start": 160.88,
+        "end": 161.68,
+        "word": "1."
+      },
+      {
+        "start": 162.52,
+        "end": 162.92,
+        "word": " The"
+      },
+      {
+        "start": 162.92,
+        "end": 163.28,
+        "word": " child"
+      },
+      {
+        "start": 163.28,
+        "end": 163.76,
+        "word": " pointed"
+      },
+      {
+        "start": 163.76,
+        "end": 164.2,
+        "word": " at"
+      },
+      {
+        "start": 164.2,
+        "end": 164.34,
+        "word": " a"
+      },
+      {
+        "start": 164.34,
+        "end": 164.82,
+        "word": " strange"
+      },
+      {
+        "start": 164.82,
+        "end": 165.4,
+        "word": " object"
+      },
+      {
+        "start": 165.4,
+        "end": 165.76,
+        "word": " on"
+      },
+      {
+        "start": 165.76,
+        "end": 165.94,
+        "word": " the"
+      },
+      {
+        "start": 165.94,
+        "end": 166.38,
+        "word": " ground."
+      }
+    ]
+  },
+  {
+    "start": 171.58,
+    "end": 176.5,
+    "text": "2. He offered to carry the heavy box for me yesterday.",
+    "words": [
+      {
+        "start": 171.62,
+        "end": 172.42,
+        "word": "2."
+      },
+      {
+        "start": 172.78,
+        "end": 173.12,
+        "word": " He"
+      },
+      {
+        "start": 173.12,
+        "end": 173.6,
+        "word": " offered"
+      },
+      {
+        "start": 173.6,
+        "end": 174.02,
+        "word": " to"
+      },
+      {
+        "start": 174.02,
+        "end": 174.48,
+        "word": " carry"
+      },
+      {
+        "start": 174.48,
+        "end": 174.7,
+        "word": " the"
+      },
+      {
+        "start": 174.7,
+        "end": 174.98,
+        "word": " heavy"
+      },
+      {
+        "start": 174.98,
+        "end": 175.38,
+        "word": " box"
+      },
+      {
+        "start": 175.38,
+        "end": 175.58,
+        "word": " for"
+      },
+      {
+        "start": 175.58,
+        "end": 175.82,
+        "word": " me"
+      },
+      {
+        "start": 175.82,
+        "end": 176.4,
+        "word": " yesterday."
+      }
+    ]
+  },
+  {
+    "start": 182.54,
+    "end": 186.62,
+    "text": "3. We often eat breakfast together in the morning.",
+    "words": [
+      {
+        "start": 182.58,
+        "end": 183.38,
+        "word": "3."
+      },
+      {
+        "start": 183.78,
+        "end": 184.08,
+        "word": " We"
+      },
+      {
+        "start": 184.08,
+        "end": 184.42,
+        "word": " often"
+      },
+      {
+        "start": 184.42,
+        "end": 184.66,
+        "word": " eat"
+      },
+      {
+        "start": 184.66,
+        "end": 185.16,
+        "word": " breakfast"
+      },
+      {
+        "start": 185.16,
+        "end": 185.64,
+        "word": " together"
+      },
+      {
+        "start": 185.64,
+        "end": 186.0,
+        "word": " in"
+      },
+      {
+        "start": 186.0,
+        "end": 186.16,
+        "word": " the"
+      },
+      {
+        "start": 186.16,
+        "end": 186.52,
+        "word": " morning."
+      }
+    ]
+  },
+  {
+    "start": 192.1,
+    "end": 197.34,
+    "text": "4. Many athletes dreamed of joining the Olympic Games",
+    "words": [
+      {
+        "start": 192.14,
+        "end": 193.02,
+        "word": "4."
+      },
+      {
+        "start": 193.38,
+        "end": 193.8,
+        "word": " Many"
+      },
+      {
+        "start": 193.8,
+        "end": 194.3,
+        "word": " athletes"
+      },
+      {
+        "start": 194.3,
+        "end": 194.96,
+        "word": " dreamed"
+      },
+      {
+        "start": 194.96,
+        "end": 195.26,
+        "word": " of"
+      },
+      {
+        "start": 195.26,
+        "end": 195.72,
+        "word": " joining"
+      },
+      {
+        "start": 195.72,
+        "end": 196.02,
+        "word": " the"
+      },
+      {
+        "start": 196.02,
+        "end": 196.6,
+        "word": " Olympic"
+      },
+      {
+        "start": 196.6,
+        "end": 197.24,
+        "word": " Games"
+      }
+    ]
+  },
+  {
+    "start": 202.6,
+    "end": 206.74,
+    "text": "5. This old clock can still operate well",
+    "words": [
+      {
+        "start": 202.64,
+        "end": 203.52,
+        "word": "5."
+      },
+      {
+        "start": 203.94,
+        "end": 204.36,
+        "word": " This"
+      },
+      {
+        "start": 204.36,
+        "end": 204.68,
+        "word": " old"
+      },
+      {
+        "start": 204.68,
+        "end": 205.08,
+        "word": " clock"
+      },
+      {
+        "start": 205.08,
+        "end": 205.36,
+        "word": " can"
+      },
+      {
+        "start": 205.36,
+        "end": 205.68,
+        "word": " still"
+      },
+      {
+        "start": 205.68,
+        "end": 206.16,
+        "word": " operate"
+      },
+      {
+        "start": 206.16,
+        "end": 206.64,
+        "word": " well"
+      }
+    ]
+  },
+  {
+    "start": 209.72,
+    "end": 215.68,
+    "text": "6. My teacher asked for our opinion on the new rule",
+    "words": [
+      {
+        "start": 209.76,
+        "end": 210.64,
+        "word": "6."
+      },
+      {
+        "start": 211.08,
+        "end": 211.54,
+        "word": " My"
+      },
+      {
+        "start": 211.54,
+        "end": 211.88,
+        "word": " teacher"
+      },
+      {
+        "start": 211.88,
+        "end": 212.5,
+        "word": " asked"
+      },
+      {
+        "start": 212.5,
+        "end": 213.14,
+        "word": " for"
+      },
+      {
+        "start": 213.14,
+        "end": 213.46,
+        "word": " our"
+      },
+      {
+        "start": 213.46,
+        "end": 214.06,
+        "word": " opinion"
+      },
+      {
+        "start": 214.06,
+        "end": 214.66,
+        "word": " on"
+      },
+      {
+        "start": 214.66,
+        "end": 214.84,
+        "word": " the"
+      },
+      {
+        "start": 214.84,
+        "end": 215.16,
+        "word": " new"
+      },
+      {
+        "start": 215.16,
+        "end": 215.58,
+        "word": " rule"
+      }
+    ]
+  },
+  {
+    "start": 221.24,
+    "end": 225.94,
+    "text": "7. Our classroom is opposite the school library.",
+    "words": [
+      {
+        "start": 221.28,
+        "end": 222.24,
+        "word": "7."
+      },
+      {
+        "start": 222.58,
+        "end": 222.94,
+        "word": " Our"
+      },
+      {
+        "start": 222.94,
+        "end": 223.54,
+        "word": " classroom"
+      },
+      {
+        "start": 223.54,
+        "end": 223.9,
+        "word": " is"
+      },
+      {
+        "start": 223.9,
+        "end": 224.38,
+        "word": " opposite"
+      },
+      {
+        "start": 224.38,
+        "end": 224.92,
+        "word": " the"
+      },
+      {
+        "start": 224.92,
+        "end": 225.22,
+        "word": " school"
+      },
+      {
+        "start": 225.22,
+        "end": 225.84,
+        "word": " library."
+      }
+    ]
+  },
+  {
+    "start": 230.12,
+    "end": 235.0,
+    "text": "8. She will order a hamburger at the restaurant.",
+    "words": [
+      {
+        "start": 230.16,
+        "end": 231.12,
+        "word": "8."
+      },
+      {
+        "start": 231.5,
+        "end": 232.08,
+        "word": " She"
+      },
+      {
+        "start": 232.08,
+        "end": 232.36,
+        "word": " will"
+      },
+      {
+        "start": 232.36,
+        "end": 232.88,
+        "word": " order"
+      },
+      {
+        "start": 232.88,
+        "end": 233.12,
+        "word": " a"
+      },
+      {
+        "start": 233.12,
+        "end": 233.62,
+        "word": " hamburger"
+      },
+      {
+        "start": 233.62,
+        "end": 234.16,
+        "word": " at"
+      },
+      {
+        "start": 234.16,
+        "end": 234.34,
+        "word": " the"
+      },
+      {
+        "start": 234.34,
+        "end": 234.9,
+        "word": " restaurant."
+      }
+    ]
+  },
+  {
+    "start": 239.6,
+    "end": 244.82,
+    "text": "9. They organized a picnic in the park last Sunday.",
+    "words": [
+      {
+        "start": 239.64,
+        "end": 240.6,
+        "word": "9."
+      },
+      {
+        "start": 240.98,
+        "end": 241.18,
+        "word": " They"
+      },
+      {
+        "start": 241.18,
+        "end": 241.66,
+        "word": " organized"
+      },
+      {
+        "start": 241.66,
+        "end": 242.12,
+        "word": " a"
+      },
+      {
+        "start": 242.12,
+        "end": 242.52,
+        "word": " picnic"
+      },
+      {
+        "start": 242.52,
+        "end": 242.96,
+        "word": " in"
+      },
+      {
+        "start": 242.96,
+        "end": 243.14,
+        "word": " the"
+      },
+      {
+        "start": 243.14,
+        "end": 243.68,
+        "word": " park"
+      },
+      {
+        "start": 243.68,
+        "end": 244.1,
+        "word": " last"
+      },
+      {
+        "start": 244.1,
+        "end": 244.72,
+        "word": " Sunday."
+      }
+    ]
+  },
+  {
+    "start": 250.0,
+    "end": 254.32,
+    "text": "10. Grandma is baking cookies in the oven now.",
+    "words": [
+      {
+        "start": 250.04,
+        "end": 250.84,
+        "word": "10."
+      },
+      {
+        "start": 251.06,
+        "end": 251.54,
+        "word": " Grandma"
+      },
+      {
+        "start": 251.54,
+        "end": 251.98,
+        "word": " is"
+      },
+      {
+        "start": 251.98,
+        "end": 252.38,
+        "word": " baking"
+      },
+      {
+        "start": 252.38,
+        "end": 253.02,
+        "word": " cookies"
+      },
+      {
+        "start": 253.02,
+        "end": 253.34,
+        "word": " in"
+      },
+      {
+        "start": 253.34,
+        "end": 253.48,
+        "word": " the"
+      },
+      {
+        "start": 253.48,
+        "end": 253.86,
+        "word": " oven"
+      },
+      {
+        "start": 253.86,
+        "end": 254.22,
+        "word": " now."
+      }
+    ]
+  },
+  {
+    "start": 259.36,
+    "end": 263.84,
+    "text": "11. I need to pack my clothes before the trip.",
+    "words": [
+      {
+        "start": 259.4,
+        "end": 260.2,
+        "word": "11."
+      },
+      {
+        "start": 260.66,
+        "end": 260.98,
+        "word": " I"
+      },
+      {
+        "start": 260.98,
+        "end": 261.14,
+        "word": " need"
+      },
+      {
+        "start": 261.14,
+        "end": 261.32,
+        "word": " to"
+      },
+      {
+        "start": 261.32,
+        "end": 261.68,
+        "word": " pack"
+      },
+      {
+        "start": 261.68,
+        "end": 261.92,
+        "word": " my"
+      },
+      {
+        "start": 261.92,
+        "end": 262.52,
+        "word": " clothes"
+      },
+      {
+        "start": 262.52,
+        "end": 262.96,
+        "word": " before"
+      },
+      {
+        "start": 262.96,
+        "end": 263.32,
+        "word": " the"
+      },
+      {
+        "start": 263.32,
+        "end": 263.74,
+        "word": " trip."
+      }
+    ]
+  },
+  {
+    "start": 267.5,
+    "end": 272.32,
+    "text": "12. He gave me a packet of chips as a gift.",
+    "words": [
+      {
+        "start": 267.54,
+        "end": 268.34,
+        "word": "12."
+      },
+      {
+        "start": 268.8,
+        "end": 269.08,
+        "word": " He"
+      },
+      {
+        "start": 269.08,
+        "end": 269.42,
+        "word": " gave"
+      },
+      {
+        "start": 269.42,
+        "end": 269.64,
+        "word": " me"
+      },
+      {
+        "start": 269.64,
+        "end": 269.9,
+        "word": " a"
+      },
+      {
+        "start": 269.9,
+        "end": 270.32,
+        "word": " packet"
+      },
+      {
+        "start": 270.32,
+        "end": 270.72,
+        "word": " of"
+      },
+      {
+        "start": 270.72,
+        "end": 271.12,
+        "word": " chips"
+      },
+      {
+        "start": 271.12,
+        "end": 271.46,
+        "word": " as"
+      },
+      {
+        "start": 271.46,
+        "end": 271.66,
+        "word": " a"
+      },
+      {
+        "start": 271.66,
+        "end": 272.22,
+        "word": " gift."
+      }
+    ]
+  },
+  {
+    "start": 278.32,
+    "end": 283.36,
+    "text": "13. Please write a short paragraph about your hobby",
+    "words": [
+      {
+        "start": 278.36,
+        "end": 279.16,
+        "word": "13."
+      },
+      {
+        "start": 279.64,
+        "end": 280.04,
+        "word": " Please"
+      },
+      {
+        "start": 280.04,
+        "end": 280.44,
+        "word": " write"
+      },
+      {
+        "start": 280.44,
+        "end": 280.66,
+        "word": " a"
+      },
+      {
+        "start": 280.66,
+        "end": 281.0,
+        "word": " short"
+      },
+      {
+        "start": 281.0,
+        "end": 281.58,
+        "word": " paragraph"
+      },
+      {
+        "start": 281.58,
+        "end": 282.16,
+        "word": " about"
+      },
+      {
+        "start": 282.16,
+        "end": 282.68,
+        "word": " your"
+      },
+      {
+        "start": 282.68,
+        "end": 283.26,
+        "word": " hobby"
+      }
+    ]
+  },
+  {
+    "start": 289.02,
+    "end": 294.1,
+    "text": "14. Tom is my partner in the English project",
+    "words": [
+      {
+        "start": 289.06,
+        "end": 290.12,
+        "word": "14."
+      },
+      {
+        "start": 290.6,
+        "end": 290.94,
+        "word": " Tom"
+      },
+      {
+        "start": 290.94,
+        "end": 291.24,
+        "word": " is"
+      },
+      {
+        "start": 291.24,
+        "end": 291.46,
+        "word": " my"
+      },
+      {
+        "start": 291.46,
+        "end": 291.96,
+        "word": " partner"
+      },
+      {
+        "start": 291.96,
+        "end": 292.42,
+        "word": " in"
+      },
+      {
+        "start": 292.42,
+        "end": 292.64,
+        "word": " the"
+      },
+      {
+        "start": 292.64,
+        "end": 293.06,
+        "word": " English"
+      },
+      {
+        "start": 293.06,
+        "end": 294.0,
+        "word": " project"
+      }
+    ]
+  },
+  {
+    "start": 296.92,
+    "end": 299.56,
+    "text": "晨读部分到此结束",
+    "words": [
+      {
+        "start": 296.96,
+        "end": 297.76,
+        "word": "晨"
+      },
+      {
+        "start": 297.76,
+        "end": 297.98,
+        "word": "读"
+      },
+      {
+        "start": 297.98,
+        "end": 298.32,
+        "word": "部分"
+      },
+      {
+        "start": 298.32,
+        "end": 298.72,
+        "word": "到"
+      },
+      {
+        "start": 298.72,
+        "end": 298.96,
+        "word": "此"
+      },
+      {
+        "start": 298.96,
+        "end": 299.24,
+        "word": "结"
+      },
+      {
+        "start": 299.24,
+        "end": 299.46,
+        "word": "束"
+      }
+    ]
+  }
+]

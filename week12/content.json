@@ -1,0 +1,1941 @@
+{
+  "sections": [
+    {
+      "id": "words",
+      "title": "课内单词",
+      "subtitle": "14 个单词 · 发明与简单机械",
+      "items": [
+        {
+          "en": "invent",
+          "zh": "发明 v.",
+          "words": [
+            {
+              "word": "invent",
+              "start": 8.96,
+              "end": 9.83
+            }
+          ],
+          "start": 8.96,
+          "end": 9.83
+        },
+        {
+          "en": "invention",
+          "zh": "发明 n.",
+          "words": [
+            {
+              "word": "invention",
+              "start": 11.25,
+              "end": 13.09
+            }
+          ],
+          "start": 11.25,
+          "end": 13.09
+        },
+        {
+          "en": "slide",
+          "zh": "滑梯 n.",
+          "words": [
+            {
+              "word": "slide",
+              "start": 14.19,
+              "end": 14.82
+            }
+          ],
+          "start": 14.19,
+          "end": 14.82
+        },
+        {
+          "en": "seesaw",
+          "zh": "跷跷板 n.",
+          "words": [
+            {
+              "word": "seesaw",
+              "start": 15.2,
+              "end": 17.59
+            }
+          ],
+          "start": 15.2,
+          "end": 17.59
+        },
+        {
+          "en": "watch",
+          "zh": "手表 n.",
+          "words": [
+            {
+              "word": "watch",
+              "start": 18.47,
+              "end": 20.06
+            }
+          ],
+          "start": 18.47,
+          "end": 20.06
+        },
+        {
+          "en": "lever",
+          "zh": "杠杆 n.",
+          "words": [
+            {
+              "word": "lever",
+              "start": 20.8,
+              "end": 21.53
+            }
+          ],
+          "start": 20.8,
+          "end": 21.53
+        },
+        {
+          "en": "wheel",
+          "zh": "轮子 n.",
+          "words": [
+            {
+              "word": "wheel",
+              "start": 22.93,
+              "end": 24.74
+            }
+          ],
+          "start": 22.93,
+          "end": 24.74
+        },
+        {
+          "en": "simple",
+          "zh": "简单的 adj.",
+          "words": [
+            {
+              "word": "simple",
+              "start": 25.05,
+              "end": 26.46
+            }
+          ],
+          "start": 25.05,
+          "end": 26.46
+        },
+        {
+          "en": "machine",
+          "zh": "机器 n.",
+          "words": [
+            {
+              "word": "machine",
+              "start": 27.12,
+              "end": 28.65
+            }
+          ],
+          "start": 27.12,
+          "end": 28.65
+        },
+        {
+          "en": "basic",
+          "zh": "基本的；基础的 adj.",
+          "words": [
+            {
+              "word": "basic",
+              "start": 29.52,
+              "end": 30.39
+            }
+          ],
+          "start": 29.52,
+          "end": 30.39
+        },
+        {
+          "en": "everyday",
+          "zh": "每天的 adj.",
+          "words": [
+            {
+              "word": "everyday",
+              "start": 32.0,
+              "end": 33.75
+            }
+          ],
+          "start": 32.0,
+          "end": 33.75
+        },
+        {
+          "en": "opener",
+          "zh": "起瓶器 n.",
+          "words": [
+            {
+              "word": "opener",
+              "start": 34.45,
+              "end": 35.23
+            }
+          ],
+          "start": 34.45,
+          "end": 35.23
+        },
+        {
+          "en": "ramp",
+          "zh": "斜坡；坡道 n.",
+          "words": [
+            {
+              "word": "ramp",
+              "start": 36.45,
+              "end": 37.14
+            }
+          ],
+          "start": 36.45,
+          "end": 37.14
+        },
+        {
+          "en": "daily",
+          "zh": "日常的 adj.",
+          "words": [
+            {
+              "word": "daily",
+              "start": 38.55,
+              "end": 39.18
+            }
+          ],
+          "start": 38.55,
+          "end": 39.18
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "title": "重点词组",
+      "subtitle": "11 个词组 · 连起来读",
+      "items": [
+        {
+          "en": "change our lives",
+          "zh": "改变我们的生活",
+          "words": [
+            {
+              "word": " change",
+              "start": 43.01,
+              "end": 43.45
+            },
+            {
+              "word": " our",
+              "start": 43.45,
+              "end": 43.73
+            },
+            {
+              "word": " lives",
+              "start": 43.73,
+              "end": 44.25
+            }
+          ],
+          "start": 43.01,
+          "end": 44.44
+        },
+        {
+          "en": "inventions around us",
+          "zh": "我们周围的发明",
+          "words": [
+            {
+              "word": " inventions",
+              "start": 48.32,
+              "end": 48.9
+            },
+            {
+              "word": " around",
+              "start": 48.9,
+              "end": 49.42
+            },
+            {
+              "word": " us",
+              "start": 49.42,
+              "end": 49.74
+            }
+          ],
+          "start": 48.32,
+          "end": 49.82
+        },
+        {
+          "en": "each side of the seesaw",
+          "zh": "跷跷板的每一边",
+          "words": [
+            {
+              "word": " each",
+              "start": 53.54,
+              "end": 53.82
+            },
+            {
+              "word": " side",
+              "start": 53.82,
+              "end": 54.22
+            },
+            {
+              "word": " of",
+              "start": 54.22,
+              "end": 54.54
+            },
+            {
+              "word": " the",
+              "start": 54.54,
+              "end": 54.68
+            },
+            {
+              "word": " seesaw",
+              "start": 54.68,
+              "end": 55.22
+            }
+          ],
+          "start": 53.54,
+          "end": 55.4
+        },
+        {
+          "en": "make ... easy ...",
+          "zh": "让……（变得）容易……",
+          "words": [
+            {
+              "word": " make ...",
+              "start": 59.07,
+              "end": 59.39
+            },
+            {
+              "word": " easy ...",
+              "start": 59.39,
+              "end": 59.95
+            }
+          ],
+          "start": 59.07,
+          "end": 61.07
+        },
+        {
+          "en": "inventions for travel",
+          "zh": "旅行（相关的）发明",
+          "words": [
+            {
+              "word": " inventions",
+              "start": 63.47,
+              "end": 64.05
+            },
+            {
+              "word": " for",
+              "start": 64.05,
+              "end": 64.37
+            },
+            {
+              "word": " travel",
+              "start": 64.37,
+              "end": 64.77
+            }
+          ],
+          "start": 63.47,
+          "end": 64.99
+        },
+        {
+          "en": "on land",
+          "zh": "在陆地上",
+          "words": [
+            {
+              "word": " on",
+              "start": 67.23,
+              "end": 67.49
+            },
+            {
+              "word": " land",
+              "start": 67.49,
+              "end": 67.79
+            }
+          ],
+          "start": 67.23,
+          "end": 68.11
+        },
+        {
+          "en": "get into the building",
+          "zh": "进入大楼",
+          "words": [
+            {
+              "word": " get",
+              "start": 70.17,
+              "end": 70.39
+            },
+            {
+              "word": " into",
+              "start": 70.39,
+              "end": 70.93
+            },
+            {
+              "word": " the",
+              "start": 70.93,
+              "end": 71.13
+            },
+            {
+              "word": " building",
+              "start": 71.13,
+              "end": 71.53
+            }
+          ],
+          "start": 70.17,
+          "end": 71.78
+        },
+        {
+          "en": "go from ... to ...",
+          "zh": "从……去到……",
+          "words": [
+            {
+              "word": " go",
+              "start": 73.89,
+              "end": 74.17
+            },
+            {
+              "word": " from ...",
+              "start": 74.17,
+              "end": 74.71
+            },
+            {
+              "word": " to ...",
+              "start": 74.71,
+              "end": 75.43
+            }
+          ],
+          "start": 73.89,
+          "end": 75.66
+        },
+        {
+          "en": "ride on a seesaw",
+          "zh": "玩跷跷板",
+          "words": [
+            {
+              "word": " ride",
+              "start": 77.32,
+              "end": 77.64
+            },
+            {
+              "word": " on",
+              "start": 77.64,
+              "end": 77.82
+            },
+            {
+              "word": " a",
+              "start": 77.82,
+              "end": 78.0
+            },
+            {
+              "word": " seesaw",
+              "start": 78.0,
+              "end": 78.56
+            }
+          ],
+          "start": 77.32,
+          "end": 78.73
+        },
+        {
+          "en": "hot-air balloons",
+          "zh": "热气球",
+          "words": [
+            {
+              "word": " hot-air",
+              "start": 81.53,
+              "end": 82.09
+            },
+            {
+              "word": " balloons",
+              "start": 82.09,
+              "end": 82.55
+            }
+          ],
+          "start": 81.53,
+          "end": 82.93
+        },
+        {
+          "en": "in nature",
+          "zh": "在自然界",
+          "words": [
+            {
+              "word": " in",
+              "start": 84.91,
+              "end": 85.17
+            },
+            {
+              "word": " nature",
+              "start": 85.17,
+              "end": 85.59
+            }
+          ],
+          "start": 84.91,
+          "end": 85.89
+        }
+      ]
+    },
+    {
+      "id": "sentences",
+      "title": "课内句子",
+      "subtitle": "11 句 · 读出完整意思",
+      "items": [
+        {
+          "en": "A child can move smoothly down it.",
+          "zh": "孩子可以顺着它平稳地滑下来。",
+          "words": [
+            {
+              "word": " A",
+              "start": 89.75,
+              "end": 89.95
+            },
+            {
+              "word": " child",
+              "start": 89.95,
+              "end": 90.43
+            },
+            {
+              "word": " can",
+              "start": 90.43,
+              "end": 90.67
+            },
+            {
+              "word": " move",
+              "start": 90.67,
+              "end": 90.95
+            },
+            {
+              "word": " smoothly",
+              "start": 90.95,
+              "end": 91.57
+            },
+            {
+              "word": " down",
+              "start": 91.57,
+              "end": 91.93
+            },
+            {
+              "word": " it.",
+              "start": 91.93,
+              "end": 92.31
+            }
+          ],
+          "start": 89.75,
+          "end": 92.32
+        },
+        {
+          "en": "People invented a lot of things to make travel easy.",
+          "zh": "人们发明了很多东西让出行变得便利。",
+          "words": [
+            {
+              "word": " People",
+              "start": 98.24,
+              "end": 98.54
+            },
+            {
+              "word": " invented",
+              "start": 98.54,
+              "end": 99.26
+            },
+            {
+              "word": " a",
+              "start": 99.26,
+              "end": 99.56
+            },
+            {
+              "word": " lot",
+              "start": 99.56,
+              "end": 99.84
+            },
+            {
+              "word": " of",
+              "start": 99.84,
+              "end": 100.02
+            },
+            {
+              "word": " things",
+              "start": 100.02,
+              "end": 100.56
+            },
+            {
+              "word": " to",
+              "start": 100.56,
+              "end": 100.64
+            },
+            {
+              "word": " make",
+              "start": 100.64,
+              "end": 100.84
+            },
+            {
+              "word": " travel",
+              "start": 100.84,
+              "end": 101.26
+            },
+            {
+              "word": " easy.",
+              "start": 101.26,
+              "end": 102.16
+            }
+          ],
+          "start": 98.24,
+          "end": 102.18
+        },
+        {
+          "en": "Where can you see wheels in our daily lives?",
+          "zh": "在我们的每日生活中，你在哪能看到轮子？",
+          "words": [
+            {
+              "word": " Where",
+              "start": 108.16,
+              "end": 108.4
+            },
+            {
+              "word": " can",
+              "start": 108.4,
+              "end": 108.68
+            },
+            {
+              "word": " you",
+              "start": 108.68,
+              "end": 108.88
+            },
+            {
+              "word": " see",
+              "start": 108.88,
+              "end": 109.14
+            },
+            {
+              "word": " wheels",
+              "start": 109.14,
+              "end": 109.52
+            },
+            {
+              "word": " in",
+              "start": 109.52,
+              "end": 109.88
+            },
+            {
+              "word": " our",
+              "start": 109.88,
+              "end": 110.12
+            },
+            {
+              "word": " daily",
+              "start": 110.12,
+              "end": 110.44
+            },
+            {
+              "word": " lives?",
+              "start": 110.44,
+              "end": 111.1
+            }
+          ],
+          "start": 108.16,
+          "end": 111.12
+        },
+        {
+          "en": "Simple machines are the most basic inventions.",
+          "zh": "简单机械是最基础的发明。",
+          "words": [
+            {
+              "word": " Simple",
+              "start": 117.62,
+              "end": 118.46
+            },
+            {
+              "word": " machines",
+              "start": 118.46,
+              "end": 119.12
+            },
+            {
+              "word": " are",
+              "start": 119.12,
+              "end": 119.58
+            },
+            {
+              "word": " the",
+              "start": 119.58,
+              "end": 119.72
+            },
+            {
+              "word": " most",
+              "start": 119.72,
+              "end": 120.12
+            },
+            {
+              "word": " basic",
+              "start": 120.12,
+              "end": 120.76
+            },
+            {
+              "word": " inventions.",
+              "start": 120.76,
+              "end": 121.86
+            }
+          ],
+          "start": 117.62,
+          "end": 121.87
+        },
+        {
+          "en": "A boy sits down on one side, and his friend on the other side goes up.",
+          "zh": "在一边儿的男孩向下坐，另一边的他的朋友就升起来了。",
+          "words": [
+            {
+              "word": " A",
+              "start": 129.41,
+              "end": 130.49
+            },
+            {
+              "word": " boy",
+              "start": 130.49,
+              "end": 130.79
+            },
+            {
+              "word": " sits",
+              "start": 130.79,
+              "end": 131.15
+            },
+            {
+              "word": " down",
+              "start": 131.15,
+              "end": 131.49
+            },
+            {
+              "word": " on",
+              "start": 131.49,
+              "end": 131.75
+            },
+            {
+              "word": " one",
+              "start": 131.75,
+              "end": 131.97
+            },
+            {
+              "word": " side,",
+              "start": 131.97,
+              "end": 132.73
+            },
+            {
+              "word": " and",
+              "start": 132.73,
+              "end": 132.83
+            },
+            {
+              "word": " his",
+              "start": 132.83,
+              "end": 133.05
+            },
+            {
+              "word": " friend",
+              "start": 133.05,
+              "end": 133.45
+            },
+            {
+              "word": " on",
+              "start": 133.45,
+              "end": 133.71
+            },
+            {
+              "word": " the",
+              "start": 133.71,
+              "end": 133.89
+            },
+            {
+              "word": " other",
+              "start": 133.89,
+              "end": 134.15
+            },
+            {
+              "word": " side",
+              "start": 134.15,
+              "end": 134.57
+            },
+            {
+              "word": " goes",
+              "start": 134.57,
+              "end": 134.79
+            },
+            {
+              "word": " up.",
+              "start": 134.79,
+              "end": 135.39
+            }
+          ],
+          "start": 129.41,
+          "end": 135.41
+        },
+        {
+          "en": "Inside an old clock or watch, you can also see tiny wheels.",
+          "zh": "在老式钟表里面，你也能看到小轮子。",
+          "words": [
+            {
+              "word": " Inside",
+              "start": 145.38,
+              "end": 146.44
+            },
+            {
+              "word": " an",
+              "start": 146.44,
+              "end": 146.94
+            },
+            {
+              "word": " old",
+              "start": 146.94,
+              "end": 147.58
+            },
+            {
+              "word": " clock",
+              "start": 147.58,
+              "end": 148.0
+            },
+            {
+              "word": " or",
+              "start": 148.0,
+              "end": 148.38
+            },
+            {
+              "word": " watch,",
+              "start": 148.38,
+              "end": 149.28
+            },
+            {
+              "word": " you",
+              "start": 149.28,
+              "end": 149.32
+            },
+            {
+              "word": " can",
+              "start": 149.32,
+              "end": 149.48
+            },
+            {
+              "word": " also",
+              "start": 149.48,
+              "end": 149.94
+            },
+            {
+              "word": " see",
+              "start": 149.94,
+              "end": 150.28
+            },
+            {
+              "word": " tiny",
+              "start": 150.28,
+              "end": 150.82
+            },
+            {
+              "word": " wheels.",
+              "start": 150.82,
+              "end": 151.6
+            }
+          ],
+          "start": 145.38,
+          "end": 151.62
+        },
+        {
+          "en": "Things can move up and down more easily on a ramp.",
+          "zh": "物体在斜面上可以更容易地上下移动。",
+          "words": [
+            {
+              "word": " Things",
+              "start": 161.18,
+              "end": 161.54
+            },
+            {
+              "word": " can",
+              "start": 161.54,
+              "end": 161.76
+            },
+            {
+              "word": " move",
+              "start": 161.76,
+              "end": 162.1
+            },
+            {
+              "word": " up",
+              "start": 162.1,
+              "end": 162.32
+            },
+            {
+              "word": " and",
+              "start": 162.32,
+              "end": 162.58
+            },
+            {
+              "word": " down",
+              "start": 162.58,
+              "end": 162.94
+            },
+            {
+              "word": " more",
+              "start": 162.94,
+              "end": 163.26
+            },
+            {
+              "word": " easily",
+              "start": 163.26,
+              "end": 163.78
+            },
+            {
+              "word": " on",
+              "start": 163.78,
+              "end": 164.2
+            },
+            {
+              "word": " a",
+              "start": 164.2,
+              "end": 164.34
+            },
+            {
+              "word": " ramp.",
+              "start": 164.34,
+              "end": 164.98
+            }
+          ],
+          "start": 161.18,
+          "end": 165.0
+        },
+        {
+          "en": "People in wheelchairs use ramps to go into and out of buildings.",
+          "zh": "坐轮椅的人利用斜坡进出建筑物。",
+          "words": [
+            {
+              "word": " People",
+              "start": 172.01,
+              "end": 173.21
+            },
+            {
+              "word": " in",
+              "start": 173.21,
+              "end": 173.53
+            },
+            {
+              "word": " wheelchairs",
+              "start": 173.53,
+              "end": 174.37
+            },
+            {
+              "word": " use",
+              "start": 174.37,
+              "end": 174.79
+            },
+            {
+              "word": " ramps",
+              "start": 174.79,
+              "end": 175.47
+            },
+            {
+              "word": " to",
+              "start": 175.47,
+              "end": 175.55
+            },
+            {
+              "word": " go",
+              "start": 175.55,
+              "end": 175.85
+            },
+            {
+              "word": " into",
+              "start": 175.85,
+              "end": 176.41
+            },
+            {
+              "word": " and",
+              "start": 176.41,
+              "end": 176.79
+            },
+            {
+              "word": " out",
+              "start": 176.79,
+              "end": 177.17
+            },
+            {
+              "word": " of",
+              "start": 177.17,
+              "end": 177.43
+            },
+            {
+              "word": " buildings.",
+              "start": 177.43,
+              "end": 178.23
+            }
+          ],
+          "start": 172.01,
+          "end": 178.24
+        },
+        {
+          "en": "It's easy to open the bottle with an opener.",
+          "zh": "用起瓶器打开瓶子更容易。",
+          "words": [
+            {
+              "word": " It's",
+              "start": 188.76,
+              "end": 189.92
+            },
+            {
+              "word": " easy",
+              "start": 189.92,
+              "end": 190.28
+            },
+            {
+              "word": " to",
+              "start": 190.28,
+              "end": 190.48
+            },
+            {
+              "word": " open",
+              "start": 190.48,
+              "end": 190.88
+            },
+            {
+              "word": " the",
+              "start": 190.88,
+              "end": 191.14
+            },
+            {
+              "word": " bottle",
+              "start": 191.14,
+              "end": 191.58
+            },
+            {
+              "word": " with",
+              "start": 191.58,
+              "end": 191.94
+            },
+            {
+              "word": " an",
+              "start": 191.94,
+              "end": 192.32
+            },
+            {
+              "word": " opener.",
+              "start": 192.32,
+              "end": 193.28
+            }
+          ],
+          "start": 188.76,
+          "end": 193.3
+        },
+        {
+          "en": "Eddie runs more slowly than Peter.",
+          "zh": "Eddie 比 Peter 跑得更慢。",
+          "words": [
+            {
+              "word": " Eddie",
+              "start": 201.26,
+              "end": 202.52
+            },
+            {
+              "word": " runs",
+              "start": 202.52,
+              "end": 202.88
+            },
+            {
+              "word": " more",
+              "start": 202.88,
+              "end": 203.28
+            },
+            {
+              "word": " slowly",
+              "start": 203.28,
+              "end": 203.78
+            },
+            {
+              "word": " than",
+              "start": 203.78,
+              "end": 204.1
+            },
+            {
+              "word": " Peter.",
+              "start": 204.1,
+              "end": 204.8
+            }
+          ],
+          "start": 201.26,
+          "end": 204.82
+        },
+        {
+          "en": "Mark runs the most slowly of the three.",
+          "zh": "Mark 在三者中跑得最慢。",
+          "words": [
+            {
+              "word": " Mark",
+              "start": 208.76,
+              "end": 209.82
+            },
+            {
+              "word": " runs",
+              "start": 209.82,
+              "end": 210.36
+            },
+            {
+              "word": " the",
+              "start": 210.36,
+              "end": 210.76
+            },
+            {
+              "word": " most",
+              "start": 210.76,
+              "end": 211.18
+            },
+            {
+              "word": " slowly",
+              "start": 211.18,
+              "end": 211.78
+            },
+            {
+              "word": " of",
+              "start": 211.78,
+              "end": 212.16
+            },
+            {
+              "word": " the",
+              "start": 212.16,
+              "end": 212.36
+            },
+            {
+              "word": " three.",
+              "start": 212.36,
+              "end": 212.98
+            }
+          ],
+          "start": 208.76,
+          "end": 213.0
+        }
+      ]
+    },
+    {
+      "id": "extension",
+      "title": "拓展词汇",
+      "subtitle": "14 个单词 · 对照释义读",
+      "items": [
+        {
+          "en": "positive",
+          "zh": "积极的；自信的 adj.",
+          "words": [
+            {
+              "word": "positive",
+              "start": 220.69,
+              "end": 221.58
+            }
+          ],
+          "start": 220.69,
+          "end": 221.58
+        },
+        {
+          "en": "pour",
+          "zh": "倒出；倾倒；下大雨 v.",
+          "words": [
+            {
+              "word": "pour",
+              "start": 223.22,
+              "end": 223.87
+            }
+          ],
+          "start": 223.22,
+          "end": 223.87
+        },
+        {
+          "en": "praise",
+          "zh": "赞扬；表扬 n. & v.",
+          "words": [
+            {
+              "word": "praise",
+              "start": 225.7,
+              "end": 226.47
+            }
+          ],
+          "start": 225.7,
+          "end": 226.47
+        },
+        {
+          "en": "prefer",
+          "zh": "更喜欢 v.",
+          "words": [
+            {
+              "word": "prefer",
+              "start": 227.61,
+              "end": 228.42
+            }
+          ],
+          "start": 227.61,
+          "end": 228.42
+        },
+        {
+          "en": "prepare",
+          "zh": "准备；防范 v.",
+          "words": [
+            {
+              "word": "prepare",
+              "start": 229.57,
+              "end": 230.38
+            }
+          ],
+          "start": 229.57,
+          "end": 230.38
+        },
+        {
+          "en": "president",
+          "zh": "总统；主席；负责人 n.",
+          "words": [
+            {
+              "word": "president",
+              "start": 231.14,
+              "end": 231.99
+            }
+          ],
+          "start": 231.14,
+          "end": 231.99
+        },
+        {
+          "en": "press",
+          "zh": "压；按；挤 v.",
+          "words": [
+            {
+              "word": "press",
+              "start": 232.88,
+              "end": 233.41
+            }
+          ],
+          "start": 232.88,
+          "end": 233.41
+        },
+        {
+          "en": "pressure",
+          "zh": "压力；挤压 n.",
+          "words": [
+            {
+              "word": "pressure",
+              "start": 234.46,
+              "end": 235.88
+            }
+          ],
+          "start": 234.46,
+          "end": 235.88
+        },
+        {
+          "en": "pride",
+          "zh": "自豪；骄傲 n.",
+          "words": [
+            {
+              "word": "pride",
+              "start": 236.65,
+              "end": 237.33
+            }
+          ],
+          "start": 236.65,
+          "end": 237.33
+        },
+        {
+          "en": "private",
+          "zh": "私人的；私密的 adj.",
+          "words": [
+            {
+              "word": "private",
+              "start": 238.47,
+              "end": 239.1
+            }
+          ],
+          "start": 238.47,
+          "end": 239.1
+        },
+        {
+          "en": "prize",
+          "zh": "奖；奖金；奖品 n.",
+          "words": [
+            {
+              "word": "prize",
+              "start": 240.26,
+              "end": 241.01
+            }
+          ],
+          "start": 240.26,
+          "end": 241.01
+        },
+        {
+          "en": "programme",
+          "zh": "节目；程序 n.",
+          "words": [
+            {
+              "word": "programme",
+              "start": 241.9,
+              "end": 242.72
+            }
+          ],
+          "start": 241.9,
+          "end": 242.72
+        },
+        {
+          "en": "progress",
+          "zh": "进步；进展 n.",
+          "words": [
+            {
+              "word": "progress",
+              "start": 243.72,
+              "end": 244.34
+            }
+          ],
+          "start": 243.72,
+          "end": 244.34
+        },
+        {
+          "en": "project",
+          "zh": "课题 n.",
+          "words": [
+            {
+              "word": "project",
+              "start": 245.66,
+              "end": 246.39
+            }
+          ],
+          "start": 245.66,
+          "end": 246.39
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "拓展例句",
+      "subtitle": "14 句 · 在句子里记单词",
+      "items": [
+        {
+          "en": "He is always positive when facing difficulties.",
+          "zh": "他面对困难时总是很积极。",
+          "words": [
+            {
+              "word": " He",
+              "start": 249.16,
+              "end": 250.44
+            },
+            {
+              "word": " is",
+              "start": 250.44,
+              "end": 251.26
+            },
+            {
+              "word": " always",
+              "start": 251.26,
+              "end": 251.62
+            },
+            {
+              "word": " positive",
+              "start": 251.62,
+              "end": 252.26
+            },
+            {
+              "word": " when",
+              "start": 252.26,
+              "end": 252.72
+            },
+            {
+              "word": " facing",
+              "start": 252.72,
+              "end": 253.16
+            },
+            {
+              "word": " difficulties.",
+              "start": 253.16,
+              "end": 254.34
+            }
+          ],
+          "start": 249.16,
+          "end": 254.36
+        },
+        {
+          "en": "My mom will pour the milk into the cup.",
+          "zh": "我妈妈会把牛奶倒进杯子里。",
+          "words": [
+            {
+              "word": " My",
+              "start": 261.27,
+              "end": 261.69
+            },
+            {
+              "word": " mom",
+              "start": 261.69,
+              "end": 262.57
+            },
+            {
+              "word": " will",
+              "start": 262.57,
+              "end": 262.95
+            },
+            {
+              "word": " pour",
+              "start": 262.95,
+              "end": 263.35
+            },
+            {
+              "word": " the",
+              "start": 263.35,
+              "end": 263.63
+            },
+            {
+              "word": " milk",
+              "start": 263.63,
+              "end": 263.83
+            },
+            {
+              "word": " into",
+              "start": 263.83,
+              "end": 264.25
+            },
+            {
+              "word": " the",
+              "start": 264.25,
+              "end": 264.43
+            },
+            {
+              "word": " cup.",
+              "start": 264.43,
+              "end": 264.93
+            }
+          ],
+          "start": 261.27,
+          "end": 264.94
+        },
+        {
+          "en": "Everyone gives praise to the brave boy.",
+          "zh": "每个人都赞扬那个勇敢的男孩。",
+          "words": [
+            {
+              "word": " Everyone",
+              "start": 271.24,
+              "end": 271.76
+            },
+            {
+              "word": " gives",
+              "start": 271.76,
+              "end": 272.22
+            },
+            {
+              "word": " praise",
+              "start": 272.22,
+              "end": 272.78
+            },
+            {
+              "word": " to",
+              "start": 272.78,
+              "end": 273.28
+            },
+            {
+              "word": " the",
+              "start": 273.28,
+              "end": 273.46
+            },
+            {
+              "word": " brave",
+              "start": 273.46,
+              "end": 273.9
+            },
+            {
+              "word": " boy.",
+              "start": 273.9,
+              "end": 274.6
+            }
+          ],
+          "start": 271.24,
+          "end": 274.61
+        },
+        {
+          "en": "She prefers to read books in the evening.",
+          "zh": "她更喜欢在晚上看书。",
+          "words": [
+            {
+              "word": " She",
+              "start": 280.4,
+              "end": 280.86
+            },
+            {
+              "word": " prefers",
+              "start": 280.86,
+              "end": 281.96
+            },
+            {
+              "word": " to",
+              "start": 281.96,
+              "end": 282.36
+            },
+            {
+              "word": " read",
+              "start": 282.36,
+              "end": 282.66
+            },
+            {
+              "word": " books",
+              "start": 282.66,
+              "end": 283.16
+            },
+            {
+              "word": " in",
+              "start": 283.16,
+              "end": 283.5
+            },
+            {
+              "word": " the",
+              "start": 283.5,
+              "end": 283.66
+            },
+            {
+              "word": " evening.",
+              "start": 283.66,
+              "end": 284.36
+            }
+          ],
+          "start": 280.4,
+          "end": 284.38
+        },
+        {
+          "en": "They prepare delicious food for the party.",
+          "zh": "他们为派对准备美味的食物。",
+          "words": [
+            {
+              "word": " They",
+              "start": 290.6,
+              "end": 290.78
+            },
+            {
+              "word": " prepare",
+              "start": 290.78,
+              "end": 291.18
+            },
+            {
+              "word": " delicious",
+              "start": 291.18,
+              "end": 291.8
+            },
+            {
+              "word": " food",
+              "start": 291.8,
+              "end": 292.28
+            },
+            {
+              "word": " for",
+              "start": 292.28,
+              "end": 292.62
+            },
+            {
+              "word": " the",
+              "start": 292.62,
+              "end": 292.72
+            },
+            {
+              "word": " party.",
+              "start": 292.72,
+              "end": 293.38
+            }
+          ],
+          "start": 290.6,
+          "end": 293.4
+        },
+        {
+          "en": "Our school president talks to students every week.",
+          "zh": "我们的校长每周都和学生们谈话。",
+          "words": [
+            {
+              "word": " Our",
+              "start": 299.82,
+              "end": 300.88
+            },
+            {
+              "word": " school",
+              "start": 300.88,
+              "end": 301.24
+            },
+            {
+              "word": " president",
+              "start": 301.24,
+              "end": 301.72
+            },
+            {
+              "word": " talks",
+              "start": 301.72,
+              "end": 302.54
+            },
+            {
+              "word": " to",
+              "start": 302.54,
+              "end": 302.72
+            },
+            {
+              "word": " students",
+              "start": 302.72,
+              "end": 303.14
+            },
+            {
+              "word": " every",
+              "start": 303.14,
+              "end": 303.7
+            },
+            {
+              "word": " week.",
+              "start": 303.7,
+              "end": 304.38
+            }
+          ],
+          "start": 299.82,
+          "end": 304.39
+        },
+        {
+          "en": "You can press this key to open the door.",
+          "zh": "你可以按这个键开门。",
+          "words": [
+            {
+              "word": " You",
+              "start": 309.16,
+              "end": 310.02
+            },
+            {
+              "word": " can",
+              "start": 310.02,
+              "end": 310.24
+            },
+            {
+              "word": " press",
+              "start": 310.24,
+              "end": 310.66
+            },
+            {
+              "word": " this",
+              "start": 310.66,
+              "end": 311.12
+            },
+            {
+              "word": " key",
+              "start": 311.12,
+              "end": 311.44
+            },
+            {
+              "word": " to",
+              "start": 311.44,
+              "end": 311.74
+            },
+            {
+              "word": " open",
+              "start": 311.74,
+              "end": 312.1
+            },
+            {
+              "word": " the",
+              "start": 312.1,
+              "end": 312.3
+            },
+            {
+              "word": " door.",
+              "start": 312.3,
+              "end": 312.84
+            }
+          ],
+          "start": 309.16,
+          "end": 312.86
+        },
+        {
+          "en": "The little girl feels pressure before the test.",
+          "zh": "这个小女孩考试前感到有压力。",
+          "words": [
+            {
+              "word": " The",
+              "start": 318.95,
+              "end": 319.13
+            },
+            {
+              "word": " little",
+              "start": 319.13,
+              "end": 319.37
+            },
+            {
+              "word": " girl",
+              "start": 319.37,
+              "end": 319.69
+            },
+            {
+              "word": " feels",
+              "start": 319.69,
+              "end": 320.11
+            },
+            {
+              "word": " pressure",
+              "start": 320.11,
+              "end": 320.77
+            },
+            {
+              "word": " before",
+              "start": 320.77,
+              "end": 321.23
+            },
+            {
+              "word": " the",
+              "start": 321.23,
+              "end": 321.47
+            },
+            {
+              "word": " test.",
+              "start": 321.47,
+              "end": 322.07
+            }
+          ],
+          "start": 318.95,
+          "end": 322.09
+        },
+        {
+          "en": "We take pride in our country.",
+          "zh": "我们为自己的国家感到自豪。",
+          "words": [
+            {
+              "word": " We",
+              "start": 326.96,
+              "end": 327.36
+            },
+            {
+              "word": " take",
+              "start": 327.36,
+              "end": 328.28
+            },
+            {
+              "word": " pride",
+              "start": 328.28,
+              "end": 328.64
+            },
+            {
+              "word": " in",
+              "start": 328.64,
+              "end": 328.9
+            },
+            {
+              "word": " our",
+              "start": 328.9,
+              "end": 329.16
+            },
+            {
+              "word": " country.",
+              "start": 329.16,
+              "end": 329.98
+            }
+          ],
+          "start": 326.96,
+          "end": 330.01
+        },
+        {
+          "en": "This is a private garden.",
+          "zh": "这是一个私人花园。",
+          "words": [
+            {
+              "word": " This",
+              "start": 333.06,
+              "end": 334.1
+            },
+            {
+              "word": " is",
+              "start": 334.1,
+              "end": 334.28
+            },
+            {
+              "word": " a",
+              "start": 334.28,
+              "end": 334.5
+            },
+            {
+              "word": " private",
+              "start": 334.5,
+              "end": 334.92
+            },
+            {
+              "word": " garden.",
+              "start": 334.92,
+              "end": 335.74
+            }
+          ],
+          "start": 333.06,
+          "end": 335.75
+        },
+        {
+          "en": "She got a prize for her drawing.",
+          "zh": "她因为自己的画获得了一个奖。",
+          "words": [
+            {
+              "word": " She",
+              "start": 341.58,
+              "end": 341.78
+            },
+            {
+              "word": " got",
+              "start": 341.78,
+              "end": 342.02
+            },
+            {
+              "word": " a",
+              "start": 342.02,
+              "end": 342.26
+            },
+            {
+              "word": " prize",
+              "start": 342.26,
+              "end": 342.74
+            },
+            {
+              "word": " for",
+              "start": 342.74,
+              "end": 343.04
+            },
+            {
+              "word": " her",
+              "start": 343.04,
+              "end": 343.24
+            },
+            {
+              "word": " drawing.",
+              "start": 343.24,
+              "end": 343.98
+            }
+          ],
+          "start": 341.58,
+          "end": 343.99
+        },
+        {
+          "en": "The children's programme is on TV now.",
+          "zh": "现在电视上正在播放儿童节目。",
+          "words": [
+            {
+              "word": " The",
+              "start": 347.46,
+              "end": 348.34
+            },
+            {
+              "word": " children's",
+              "start": 348.34,
+              "end": 348.96
+            },
+            {
+              "word": " programme",
+              "start": 348.96,
+              "end": 349.42
+            },
+            {
+              "word": " is",
+              "start": 349.42,
+              "end": 349.72
+            },
+            {
+              "word": " on",
+              "start": 349.72,
+              "end": 349.94
+            },
+            {
+              "word": " TV",
+              "start": 349.94,
+              "end": 350.26
+            },
+            {
+              "word": " now.",
+              "start": 350.26,
+              "end": 350.86
+            }
+          ],
+          "start": 347.46,
+          "end": 350.87
+        },
+        {
+          "en": "You will make progress if you study hard.",
+          "zh": "如果你努力学习，你会取得进步的。",
+          "words": [
+            {
+              "word": " You",
+              "start": 356.06,
+              "end": 357.0
+            },
+            {
+              "word": " will",
+              "start": 357.0,
+              "end": 357.18
+            },
+            {
+              "word": " make",
+              "start": 357.18,
+              "end": 357.46
+            },
+            {
+              "word": " progress",
+              "start": 357.46,
+              "end": 358.02
+            },
+            {
+              "word": " if",
+              "start": 358.02,
+              "end": 358.62
+            },
+            {
+              "word": " you",
+              "start": 358.62,
+              "end": 358.88
+            },
+            {
+              "word": " study",
+              "start": 358.88,
+              "end": 359.26
+            },
+            {
+              "word": " hard.",
+              "start": 359.26,
+              "end": 359.98
+            }
+          ],
+          "start": 356.06,
+          "end": 360.0
+        },
+        {
+          "en": "They finished the school project yesterday.",
+          "zh": "他们昨天完成了学校课题。",
+          "words": [
+            {
+              "word": " They",
+              "start": 364.3,
+              "end": 364.76
+            },
+            {
+              "word": " finished",
+              "start": 364.76,
+              "end": 366.12
+            },
+            {
+              "word": " the",
+              "start": 366.12,
+              "end": 366.58
+            },
+            {
+              "word": " school",
+              "start": 366.58,
+              "end": 367.02
+            },
+            {
+              "word": " project",
+              "start": 367.02,
+              "end": 367.66
+            },
+            {
+              "word": " yesterday.",
+              "start": 367.66,
+              "end": 368.86
+            }
+          ],
+          "start": 364.3,
+          "end": 368.88
+        }
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "title": "one ... the other ...",
+      "explanation": "表示“一个……另一个……”，共有两个。the other 也可以表示特定范围内剩余的全部。",
+      "examples": [
+        {
+          "en": "I have two pens. One is old. The other is new.",
+          "zh": "我有两支钢笔。一支是旧的，另一支是新的。"
+        },
+        {
+          "en": "Joe and Karen are here, but where are the other kids?",
+          "zh": "Joe 和 Karen 在这里，可是其他孩子在哪里？"
+        }
+      ]
+    },
+    {
+      "title": "invent / invention / inventor",
+      "explanation": "invent 是动词“发明”；过去式和过去分词都是 invented。invention 是名词“发明”；inventor 表示“发明家”。",
+      "examples": [
+        {
+          "en": "Edison is a great inventor. He invented a lot of inventions.",
+          "zh": "爱迪生是一位伟大的发明家。他有许多发明。"
+        }
+      ]
+    },
+    {
+      "title": "make ... + 形容词",
+      "explanation": "表示“使……（变得）……”。lives 是 life 的复数形式。",
+      "examples": [
+        {
+          "en": "The simple machines make our lives easier.",
+          "zh": "这些简单机械让我们的生活更轻松。"
+        },
+        {
+          "en": "The ramp makes work easy.",
+          "zh": "斜坡让工作变得容易。"
+        }
+      ]
+    }
+  ]
+}

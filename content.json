@@ -3,204 +3,139 @@
     {
       "id": "words",
       "title": "课内单词",
-      "subtitle": "15 个单词 · 发明与生活",
+      "subtitle": "10 个单词 · 城市与生活",
       "items": [
         {
-          "en": "playground",
-          "zh": "操场；游乐场",
-          "start": 5.58,
-          "end": 6.63,
+          "en": "snapshot",
+          "zh": "快照；照片",
+          "start": 6.678,
+          "end": 7.435,
           "words": [
             {
-              "word": "playground",
-              "start": 5.58,
-              "end": 6.63
+              "word": "snapshot",
+              "start": 6.678,
+              "end": 7.38
             }
           ]
         },
         {
-          "en": "point",
-          "zh": "尖端；点；指向",
-          "start": 7.34,
-          "end": 7.93,
+          "en": "nobody",
+          "zh": "没有人",
+          "start": 9.14,
+          "end": 9.495,
           "words": [
             {
-              "word": "point",
-              "start": 7.34,
-              "end": 7.93
+              "word": "nobody",
+              "start": 9.14,
+              "end": 9.44
             }
           ]
         },
         {
-          "en": "truck",
-          "zh": "卡车",
-          "start": 8.52,
-          "end": 9.16,
+          "en": "bored",
+          "zh": "感到无聊的",
+          "start": 9.44,
+          "end": 11.555,
           "words": [
             {
-              "word": "truck",
-              "start": 8.52,
-              "end": 9.16
+              "word": "bored",
+              "start": 9.44,
+              "end": 11.5
             }
           ]
         },
         {
-          "en": "inside",
-          "zh": "在……里面；内部",
-          "start": 9.8,
-          "end": 10.58,
+          "en": "emperor",
+          "zh": "皇帝",
+          "start": 12.596,
+          "end": 13.094999999999999,
           "words": [
             {
-              "word": "inside",
-              "start": 9.8,
-              "end": 10.58
+              "word": "emperor",
+              "start": 12.596,
+              "end": 13.04
             }
           ]
         },
         {
-          "en": "tiny",
-          "zh": "极小的",
-          "start": 11.14,
-          "end": 11.81,
+          "en": "fans",
+          "zh": "爱好者；粉丝（fan 的复数）",
+          "start": 13.04,
+          "end": 14.935,
           "words": [
             {
-              "word": "tiny",
-              "start": 11.14,
-              "end": 11.81
+              "word": "fans",
+              "start": 13.04,
+              "end": 14.88
             }
-          ]
-        },
-        {
-          "en": "ramp",
-          "zh": "斜坡；坡道",
-          "start": 12.47,
-          "end": 13.16,
-          "words": [
-            {
-              "word": "ramp",
-              "start": 12.47,
-              "end": 13.16
-            }
-          ]
-        },
-        {
-          "en": "wheelchair",
-          "zh": "轮椅",
-          "start": 13.7,
-          "end": 14.67,
-          "words": [
-            {
-              "word": "wheelchair",
-              "start": 13.7,
-              "end": 14.67
-            }
-          ]
-        },
-        {
-          "en": "hill",
-          "zh": "小山；山丘",
-          "start": 15.46,
-          "end": 16.09,
-          "words": [
-            {
-              "word": "hill",
-              "start": 15.46,
-              "end": 16.09
-            }
-          ]
-        },
-        {
-          "en": "nature",
-          "zh": "自然；自然界",
-          "start": 16.85,
-          "end": 17.57,
-          "words": [
-            {
-              "word": "nature",
-              "start": 16.85,
-              "end": 17.57
-            }
-          ]
-        },
-        {
-          "en": "board",
-          "zh": "木板",
-          "start": 18.15,
-          "end": 18.76,
-          "words": [
-            {
-              "word": "board",
-              "start": 18.15,
-              "end": 18.76
-            }
-          ]
-        },
-        {
-          "en": "cart",
-          "zh": "手推车；运货车",
-          "start": 19.49,
-          "end": 20.1,
-          "note": "cart：此处原声近音较多，暂按 cart 整理，请对照原晨读单核对。",
-          "uncertain": [
-            "cart"
           ],
+          "note": "此词原声近音较多，暂按 fans 整理，建议对照晨读单核对。",
+          "uncertain": [
+            "fans"
+          ]
+        },
+        {
+          "en": "opera",
+          "zh": "歌剧",
+          "start": 14.88,
+          "end": 16.715,
           "words": [
             {
-              "word": "cart",
-              "start": 19.49,
-              "end": 20.1
+              "word": "opera",
+              "start": 14.88,
+              "end": 16.66
             }
           ]
         },
         {
-          "en": "famous",
-          "zh": "著名的",
-          "start": 20.98,
-          "end": 21.6,
+          "en": "sell",
+          "zh": "出售；卖",
+          "start": 16.66,
+          "end": 18.375,
           "words": [
             {
-              "word": "famous",
-              "start": 20.98,
-              "end": 21.6
+              "word": "sell",
+              "start": 16.66,
+              "end": 18.32
             }
           ]
         },
         {
-          "en": "ancient",
-          "zh": "古代的",
-          "start": 22.9,
-          "end": 23.61,
+          "en": "gallery",
+          "zh": "美术馆；画廊",
+          "start": 18.32,
+          "end": 20.055,
           "words": [
             {
-              "word": "ancient",
-              "start": 22.9,
-              "end": 23.61
+              "word": "gallery",
+              "start": 18.32,
+              "end": 20.0
             }
           ]
         },
         {
-          "en": "tool",
-          "zh": "工具",
-          "start": 24.75,
-          "end": 25.49,
+          "en": "centre",
+          "zh": "中心",
+          "start": 20.0,
+          "end": 21.855,
           "words": [
             {
-              "word": "tool",
-              "start": 24.75,
-              "end": 25.49
+              "word": "centre",
+              "start": 20.0,
+              "end": 21.8
             }
           ]
         },
         {
-          "en": "sharp",
-          "zh": "锋利的；尖的",
-          "start": 25.96,
-          "end": 27.05,
+          "en": "modern",
+          "zh": "现代的",
+          "start": 21.8,
+          "end": 23.595,
           "words": [
             {
-              "word": "sharp",
-              "start": 25.96,
-              "end": 27.05
+              "word": "modern",
+              "start": 21.8,
+              "end": 23.54
             }
           ]
         }
@@ -209,250 +144,315 @@
     {
       "id": "phrases",
       "title": "重点词组",
-      "subtitle": "10 个词组 · 连起来读",
+      "subtitle": "15 个词组 · 联系城市主题记忆",
       "items": [
         {
-          "en": "push down",
-          "zh": "向下压",
-          "start": 28.9,
-          "end": 30.01,
+          "en": "shopping centre",
+          "zh": "购物中心",
+          "start": 26.235,
+          "end": 27.134999999999998,
           "words": [
             {
-              "word": " push",
-              "start": 28.9,
-              "end": 29.14
+              "word": "shopping",
+              "start": 26.235,
+              "end": 26.64
             },
             {
-              "word": " down",
-              "start": 29.14,
-              "end": 29.46
+              "word": " centre",
+              "start": 26.64,
+              "end": 27.08
             }
           ]
         },
         {
-          "en": "build a treehouse",
-          "zh": "建造树屋",
-          "start": 31.27,
-          "end": 33.31,
+          "en": "art gallery",
+          "zh": "美术馆",
+          "start": 27.08,
+          "end": 29.895,
           "words": [
             {
-              "word": " build",
-              "start": 31.27,
-              "end": 31.91
+              "word": "art",
+              "start": 27.08,
+              "end": 29.44
             },
             {
-              "word": " a",
-              "start": 31.91,
-              "end": 32.13
-            },
-            {
-              "word": " treehouse",
-              "start": 32.13,
-              "end": 32.83
+              "word": " gallery",
+              "start": 29.44,
+              "end": 29.84
             }
           ]
         },
         {
-          "en": "carry the board",
-          "zh": "搬运木板",
-          "start": 34.78,
-          "end": 35.9,
+          "en": "amusement park",
+          "zh": "游乐园",
+          "start": 32.009,
+          "end": 33.195,
           "words": [
             {
-              "word": " carry",
-              "start": 34.78,
-              "end": 35.1
+              "word": "amusement",
+              "start": 32.009,
+              "end": 32.54
             },
             {
-              "word": " the",
-              "start": 35.1,
-              "end": 35.3
-            },
-            {
-              "word": " board",
-              "start": 35.3,
-              "end": 35.66
+              "word": " park",
+              "start": 32.54,
+              "end": 33.14
             }
           ]
         },
         {
-          "en": "the most important invention",
-          "zh": "最重要的发明",
-          "start": 37.62,
-          "end": 39.66,
+          "en": "historic building",
+          "zh": "历史建筑",
+          "start": 35.316,
+          "end": 36.455,
           "words": [
             {
-              "word": " the",
-              "start": 37.62,
-              "end": 37.78
+              "word": "historic",
+              "start": 35.316,
+              "end": 35.8
             },
             {
-              "word": " most",
-              "start": 37.78,
-              "end": 38.02
-            },
-            {
-              "word": " important",
-              "start": 38.02,
-              "end": 38.64
-            },
-            {
-              "word": " invention",
-              "start": 38.64,
-              "end": 39.12
+              "word": " building",
+              "start": 35.8,
+              "end": 36.4
             }
           ]
         },
         {
-          "en": "stick a photo",
-          "zh": "粘贴一张照片",
-          "start": 41.76,
-          "end": 43.02,
+          "en": "modern building",
+          "zh": "现代建筑",
+          "start": 37.76,
+          "end": 38.655,
           "words": [
             {
-              "word": " stick",
-              "start": 41.76,
-              "end": 42.06
+              "word": "modern",
+              "start": 37.76,
+              "end": 38.08
             },
             {
-              "word": " a",
-              "start": 42.06,
-              "end": 42.3
-            },
-            {
-              "word": " photo",
-              "start": 42.3,
-              "end": 42.62
+              "word": " building",
+              "start": 38.08,
+              "end": 38.6
             }
           ]
         },
         {
-          "en": "be at work",
-          "zh": "在工作；在运转",
-          "start": 45.04,
-          "end": 45.98,
+          "en": "a mix of",
+          "zh": "……的混合",
+          "start": 40.594,
+          "end": 41.435,
           "words": [
             {
-              "word": " be",
-              "start": 45.04,
-              "end": 45.22
+              "word": "a",
+              "start": 40.594,
+              "end": 40.74
             },
             {
-              "word": " at",
-              "start": 45.22,
-              "end": 45.54
+              "word": " mix",
+              "start": 40.74,
+              "end": 41.04
             },
             {
-              "word": " work",
-              "start": 45.54,
-              "end": 45.78
+              "word": " of",
+              "start": 41.04,
+              "end": 41.38
             }
           ]
         },
         {
-          "en": "such a small leaf",
-          "zh": "如此小的一片叶子",
-          "start": 47.34,
-          "end": 48.73,
+          "en": "thousands of",
+          "zh": "成千上万的",
+          "start": 42.926,
+          "end": 44.095,
           "words": [
             {
-              "word": " such",
-              "start": 47.34,
-              "end": 47.6
+              "word": "thousands",
+              "start": 42.926,
+              "end": 43.64
             },
             {
-              "word": " a",
-              "start": 47.6,
-              "end": 47.8
+              "word": " of",
+              "start": 43.64,
+              "end": 44.04
+            }
+          ]
+        },
+        {
+          "en": "a great place to live",
+          "zh": "宜居的好地方",
+          "start": 46.895,
+          "end": 48.495,
+          "words": [
+            {
+              "word": "a",
+              "start": 46.895,
+              "end": 47.08
             },
             {
-              "word": " small",
-              "start": 47.8,
-              "end": 48.1
+              "word": " great",
+              "start": 47.08,
+              "end": 47.42
             },
             {
-              "word": " leaf",
-              "start": 48.1,
+              "word": " place",
+              "start": 47.42,
+              "end": 47.82
+            },
+            {
+              "word": " to",
+              "start": 47.82,
+              "end": 48.02
+            },
+            {
+              "word": " live",
+              "start": 48.02,
               "end": 48.44
             }
           ]
         },
         {
-          "en": "say to oneself",
-          "zh": "自言自语",
-          "start": 50.59,
-          "end": 51.89,
+          "en": "public transport",
+          "zh": "公共交通",
+          "start": 51.548,
+          "end": 52.535,
           "words": [
             {
-              "word": " say",
-              "start": 50.59,
-              "end": 50.85
+              "word": "public",
+              "start": 51.548,
+              "end": 51.9
             },
             {
-              "word": " to",
-              "start": 50.85,
-              "end": 51.05
-            },
-            {
-              "word": " oneself",
-              "start": 51.05,
-              "end": 51.33
+              "word": " transport",
+              "start": 51.9,
+              "end": 52.48
             }
           ]
         },
         {
-          "en": "have a great influence on",
-          "zh": "对……有很大的影响",
-          "start": 54.0,
-          "end": 56.19,
+          "en": "an exciting city",
+          "zh": "一座令人兴奋的城市",
+          "start": 54.707,
+          "end": 56.005,
           "words": [
             {
-              "word": " have",
-              "start": 54.0,
-              "end": 54.26
+              "word": "an",
+              "start": 54.707,
+              "end": 54.89
             },
             {
-              "word": " a",
-              "start": 54.26,
-              "end": 54.5
+              "word": " exciting",
+              "start": 54.89,
+              "end": 55.49
             },
             {
-              "word": " great",
-              "start": 54.5,
-              "end": 54.82
-            },
-            {
-              "word": " influence",
-              "start": 54.82,
-              "end": 55.5
-            },
-            {
-              "word": " on",
-              "start": 55.5,
-              "end": 55.94
+              "word": " city",
+              "start": 55.49,
+              "end": 55.95
             }
           ]
         },
         {
-          "en": "hurt one's finger",
-          "zh": "伤到某人的手指",
-          "start": 57.22,
-          "end": 58.47,
+          "en": "be busy with",
+          "zh": "忙于……",
+          "start": 58.475,
+          "end": 59.495,
           "words": [
             {
-              "word": " hurt",
-              "start": 57.22,
-              "end": 57.48
+              "word": "be",
+              "start": 58.475,
+              "end": 58.68
             },
             {
-              "word": " one's",
-              "start": 57.48,
-              "end": 57.88
+              "word": " busy",
+              "start": 58.68,
+              "end": 59.06
             },
             {
-              "word": " finger",
-              "start": 57.88,
-              "end": 58.14
+              "word": " with",
+              "start": 59.06,
+              "end": 59.44
+            }
+          ]
+        },
+        {
+          "en": "enjoy doing",
+          "zh": "喜欢做……",
+          "start": 61.365,
+          "end": 62.315,
+          "words": [
+            {
+              "word": "enjoy",
+              "start": 61.365,
+              "end": 61.82
+            },
+            {
+              "word": " doing",
+              "start": 61.82,
+              "end": 62.26
+            }
+          ]
+        },
+        {
+          "en": "a drop of water",
+          "zh": "一滴水",
+          "start": 64.807,
+          "end": 65.83500000000001,
+          "words": [
+            {
+              "word": "a",
+              "start": 64.807,
+              "end": 64.94
+            },
+            {
+              "word": " drop",
+              "start": 64.94,
+              "end": 65.2
+            },
+            {
+              "word": " of",
+              "start": 65.2,
+              "end": 65.4
+            },
+            {
+              "word": " water",
+              "start": 65.4,
+              "end": 65.78
+            }
+          ]
+        },
+        {
+          "en": "topic sentence",
+          "zh": "主题句",
+          "start": 69.228,
+          "end": 70.275,
+          "words": [
+            {
+              "word": "topic",
+              "start": 69.228,
+              "end": 69.62
+            },
+            {
+              "word": " sentence",
+              "start": 69.62,
+              "end": 70.22
+            }
+          ]
+        },
+        {
+          "en": "supporting sentences",
+          "zh": "支撑句；辅助句",
+          "start": 72.556,
+          "end": 73.89500000000001,
+          "words": [
+            {
+              "word": "supporting",
+              "start": 72.556,
+              "end": 73.1
+            },
+            {
+              "word": " sentences",
+              "start": 73.1,
+              "end": 73.84
             }
           ]
         }
@@ -461,526 +461,873 @@
     {
       "id": "sentences",
       "title": "课内句子",
-      "subtitle": "9 组句子 · 发明让生活更轻松",
+      "subtitle": "13 组句子 · 城市地标与北京",
       "items": [
         {
-          "en": "How do these inventions make our lives easier?",
-          "zh": "这些发明如何让我们的生活更轻松？",
-          "start": 62.01,
-          "end": 65.54,
+          "en": "The Xi'an Bell Tower is a historic building.",
+          "zh": "西安钟楼是一座历史建筑。",
+          "start": 76.62,
+          "end": 81.86500000000001,
           "words": [
             {
-              "word": " How",
-              "start": 62.01,
-              "end": 62.27
+              "word": "The",
+              "start": 76.62,
+              "end": 77.58
             },
             {
-              "word": " do",
-              "start": 62.27,
-              "end": 62.49
+              "word": " Xi'an",
+              "start": 78.89,
+              "end": 79.35
             },
             {
-              "word": " these",
-              "start": 62.49,
-              "end": 62.77
+              "word": " Bell",
+              "start": 79.35,
+              "end": 79.61
             },
             {
-              "word": " inventions",
-              "start": 62.77,
-              "end": 63.37
-            },
-            {
-              "word": " make",
-              "start": 63.37,
-              "end": 63.81
-            },
-            {
-              "word": " our",
-              "start": 63.81,
-              "end": 64.15
-            },
-            {
-              "word": " lives",
-              "start": 64.15,
-              "end": 64.67
-            },
-            {
-              "word": " easier?",
-              "start": 64.67,
-              "end": 65.53
-            }
-          ]
-        },
-        {
-          "en": "What do you think is the most important invention?",
-          "zh": "你认为最重要的发明是什么？",
-          "start": 70.65,
-          "end": 74.17,
-          "words": [
-            {
-              "word": " What",
-              "start": 70.65,
-              "end": 70.87
-            },
-            {
-              "word": " do",
-              "start": 70.87,
-              "end": 71.03
-            },
-            {
-              "word": " you",
-              "start": 71.03,
-              "end": 71.15
-            },
-            {
-              "word": " think",
-              "start": 71.15,
-              "end": 71.61
+              "word": " Tower",
+              "start": 79.61,
+              "end": 79.89
             },
             {
               "word": " is",
-              "start": 71.61,
-              "end": 71.91
-            },
-            {
-              "word": " the",
-              "start": 71.91,
-              "end": 72.09
-            },
-            {
-              "word": " most",
-              "start": 72.09,
-              "end": 72.37
-            },
-            {
-              "word": " important",
-              "start": 72.37,
-              "end": 73.05
-            },
-            {
-              "word": " invention?",
-              "start": 73.05,
-              "end": 74.13
-            }
-          ]
-        },
-        {
-          "en": "With a ladder, it is safe and easy to get up to the treehouse.",
-          "zh": "有了梯子，爬到树屋上就既安全又容易。",
-          "note": "ladder：此处原声读音较近，请结合原晨读单核对拼写。",
-          "uncertain": [
-            "ladder"
-          ],
-          "start": 78.71,
-          "end": 83.93,
-          "words": [
-            {
-              "word": " With",
-              "start": 78.71,
-              "end": 78.97
+              "start": 79.89,
+              "end": 80.49
             },
             {
               "word": " a",
-              "start": 78.97,
-              "end": 79.25
+              "start": 80.49,
+              "end": 80.75
             },
             {
-              "word": " ladder,",
-              "start": 79.25,
-              "end": 80.03
+              "word": " historic",
+              "start": 80.75,
+              "end": 81.37
             },
             {
-              "word": " it",
-              "start": 80.03,
-              "end": 80.17
+              "word": " building.",
+              "start": 81.37,
+              "end": 81.81
+            }
+          ]
+        },
+        {
+          "en": "It has a history of over 600 years.",
+          "zh": "它有六百多年的历史。",
+          "start": 82.447,
+          "end": 86.06500000000001,
+          "words": [
+            {
+              "word": "It",
+              "start": 82.447,
+              "end": 82.63
             },
             {
-              "word": " is",
-              "start": 80.17,
-              "end": 80.37
+              "word": " has",
+              "start": 82.63,
+              "end": 82.89
             },
             {
-              "word": " safe",
-              "start": 80.37,
-              "end": 80.91
+              "word": " a",
+              "start": 82.89,
+              "end": 83.09
             },
             {
-              "word": " and",
-              "start": 80.91,
-              "end": 81.17
-            },
-            {
-              "word": " easy",
-              "start": 81.17,
-              "end": 81.59
-            },
-            {
-              "word": " to",
-              "start": 81.59,
-              "end": 81.95
-            },
-            {
-              "word": " get",
-              "start": 81.95,
-              "end": 82.23
-            },
-            {
-              "word": " up",
-              "start": 82.23,
-              "end": 82.45
-            },
-            {
-              "word": " to",
-              "start": 82.45,
-              "end": 82.67
-            },
-            {
-              "word": " the",
-              "start": 82.67,
-              "end": 82.83
-            },
-            {
-              "word": " treehouse.",
-              "start": 82.83,
+              "word": " history",
+              "start": 83.09,
               "end": 83.51
-            }
-          ]
-        },
-        {
-          "en": "Lu Ban was a famous inventor in ancient China. He invented a lot of useful tools.",
-          "zh": "鲁班是中国古代一位著名的发明家。他发明了许多有用的工具。",
-          "start": 90.42,
-          "end": 97.89,
-          "words": [
-            {
-              "word": " Lu",
-              "start": 90.42,
-              "end": 90.7
-            },
-            {
-              "word": " Ban",
-              "start": 90.7,
-              "end": 90.92
-            },
-            {
-              "word": " was",
-              "start": 90.92,
-              "end": 91.24
-            },
-            {
-              "word": " a",
-              "start": 91.24,
-              "end": 91.5
-            },
-            {
-              "word": " famous",
-              "start": 91.5,
-              "end": 91.9
-            },
-            {
-              "word": " inventor",
-              "start": 91.9,
-              "end": 92.72
-            },
-            {
-              "word": " in",
-              "start": 92.72,
-              "end": 93.02
-            },
-            {
-              "word": " ancient",
-              "start": 93.02,
-              "end": 93.5
-            },
-            {
-              "word": " China.",
-              "start": 93.5,
-              "end": 94.68
-            },
-            {
-              "word": " He",
-              "start": 94.68,
-              "end": 94.84
-            },
-            {
-              "word": " invented",
-              "start": 94.84,
-              "end": 95.42
-            },
-            {
-              "word": " a",
-              "start": 95.42,
-              "end": 95.76
-            },
-            {
-              "word": " lot",
-              "start": 95.76,
-              "end": 96.12
             },
             {
               "word": " of",
-              "start": 96.12,
-              "end": 96.3
+              "start": 83.51,
+              "end": 83.89
             },
             {
-              "word": " useful",
-              "start": 96.3,
-              "end": 96.88
+              "word": " over",
+              "start": 83.89,
+              "end": 84.39
             },
             {
-              "word": " tools.",
-              "start": 96.88,
-              "end": 97.52
+              "word": " 600",
+              "start": 84.39,
+              "end": 85.25
+            },
+            {
+              "word": " years.",
+              "start": 85.25,
+              "end": 86.01
             }
           ]
         },
         {
-          "en": "How could such a small leaf hurt my finger?",
-          "zh": "这么小的一片叶子怎么会伤到我的手指呢？",
-          "start": 105.08,
-          "end": 108.12,
+          "en": "The Canton Tower is a modern building.",
+          "zh": "广州塔是一座现代建筑。",
+          "start": 99.503,
+          "end": 102.415,
           "words": [
             {
-              "word": " How",
-              "start": 105.08,
-              "end": 105.32
+              "word": "The",
+              "start": 99.503,
+              "end": 99.64
             },
             {
-              "word": " could",
-              "start": 105.32,
-              "end": 105.58
+              "word": " Canton",
+              "start": 99.64,
+              "end": 100.02
             },
             {
-              "word": " such",
-              "start": 105.58,
-              "end": 105.9
+              "word": " Tower",
+              "start": 100.02,
+              "end": 100.66
+            },
+            {
+              "word": " is",
+              "start": 100.66,
+              "end": 101.2
             },
             {
               "word": " a",
-              "start": 105.9,
-              "end": 106.1
+              "start": 101.2,
+              "end": 101.46
             },
             {
-              "word": " small",
-              "start": 106.1,
-              "end": 106.34
+              "word": " modern",
+              "start": 101.46,
+              "end": 101.86
             },
             {
-              "word": " leaf",
-              "start": 106.34,
-              "end": 106.76
-            },
-            {
-              "word": " hurt",
-              "start": 106.76,
-              "end": 107.1
-            },
-            {
-              "word": " my",
-              "start": 107.1,
-              "end": 107.38
-            },
-            {
-              "word": " finger?",
-              "start": 107.38,
-              "end": 108.06
+              "word": " building.",
+              "start": 101.86,
+              "end": 102.36
             }
           ]
         },
         {
-          "en": "He looked at the leaf carefully.",
-          "zh": "他仔细地看着这片叶子。",
-          "start": 113.16,
-          "end": 115.95,
+          "en": "It is about 600 meters tall.",
+          "zh": "它大约六百米高。",
+          "start": 102.36,
+          "end": 105.47500000000001,
           "words": [
             {
-              "word": " He",
-              "start": 113.16,
-              "end": 113.3
+              "word": "It",
+              "start": 102.36,
+              "end": 103.04
             },
             {
-              "word": " looked",
-              "start": 113.3,
-              "end": 113.58
+              "word": " is",
+              "start": 103.04,
+              "end": 103.24
             },
             {
-              "word": " at",
-              "start": 113.58,
-              "end": 113.96
+              "word": " about",
+              "start": 103.24,
+              "end": 103.62
             },
             {
-              "word": " the",
-              "start": 113.96,
-              "end": 114.2
+              "word": " 600",
+              "start": 103.62,
+              "end": 104.28
             },
             {
-              "word": " leaf",
-              "start": 114.2,
-              "end": 114.66
+              "word": " meters",
+              "start": 104.28,
+              "end": 104.84
             },
             {
-              "word": " carefully.",
-              "start": 114.66,
-              "end": 115.24
+              "word": " tall.",
+              "start": 104.84,
+              "end": 105.42
             }
           ]
         },
         {
-          "en": "There were many teeth on the leaf, and the teeth were sharp.",
-          "zh": "叶子上有许多齿状突起，而且很锋利。",
-          "start": 121.63,
-          "end": 125.88,
+          "en": "The China Art Museum is a gallery.",
+          "zh": "中华艺术宫是一座美术馆。",
+          "start": 115.859,
+          "end": 118.465,
           "words": [
             {
-              "word": " There",
-              "start": 121.63,
-              "end": 121.85
+              "word": "The",
+              "start": 115.859,
+              "end": 115.99
             },
             {
-              "word": " were",
-              "start": 121.85,
-              "end": 122.07
+              "word": " China",
+              "start": 115.99,
+              "end": 116.37
             },
             {
-              "word": " many",
-              "start": 122.07,
-              "end": 122.49
+              "word": " Art",
+              "start": 116.37,
+              "end": 116.77
             },
             {
-              "word": " teeth",
-              "start": 122.49,
-              "end": 123.01
+              "word": " Museum",
+              "start": 116.77,
+              "end": 117.19
             },
             {
-              "word": " on",
-              "start": 123.01,
-              "end": 123.33
+              "word": " is",
+              "start": 117.19,
+              "end": 117.67
             },
             {
-              "word": " the",
-              "start": 123.33,
-              "end": 123.53
+              "word": " a",
+              "start": 117.67,
+              "end": 117.97
             },
             {
-              "word": " leaf,",
-              "start": 123.53,
-              "end": 124.19
+              "word": " gallery.",
+              "start": 117.97,
+              "end": 118.41
+            }
+          ]
+        },
+        {
+          "en": "It is a quiet place for art lovers.",
+          "zh": "它是艺术爱好者的一处安静之所。",
+          "start": 119.121,
+          "end": 121.665,
+          "words": [
+            {
+              "word": "It",
+              "start": 119.121,
+              "end": 119.27
+            },
+            {
+              "word": " is",
+              "start": 119.27,
+              "end": 119.47
+            },
+            {
+              "word": " a",
+              "start": 119.47,
+              "end": 119.67
+            },
+            {
+              "word": " quiet",
+              "start": 119.67,
+              "end": 120.11
+            },
+            {
+              "word": " place",
+              "start": 120.11,
+              "end": 120.63
+            },
+            {
+              "word": " for",
+              "start": 120.63,
+              "end": 120.91
+            },
+            {
+              "word": " art",
+              "start": 120.91,
+              "end": 121.21
+            },
+            {
+              "word": " lovers.",
+              "start": 121.21,
+              "end": 121.61
+            }
+          ]
+        },
+        {
+          "en": "How much do you know about Beijing?",
+          "zh": "你对北京了解多少？",
+          "start": 129.206,
+          "end": 131.425,
+          "words": [
+            {
+              "word": "How",
+              "start": 129.206,
+              "end": 129.37
+            },
+            {
+              "word": " much",
+              "start": 129.37,
+              "end": 129.67
+            },
+            {
+              "word": " do",
+              "start": 129.67,
+              "end": 129.85
+            },
+            {
+              "word": " you",
+              "start": 129.85,
+              "end": 130.01
+            },
+            {
+              "word": " know",
+              "start": 130.01,
+              "end": 130.45
+            },
+            {
+              "word": " about",
+              "start": 130.45,
+              "end": 130.85
+            },
+            {
+              "word": " Beijing?",
+              "start": 130.85,
+              "end": 131.37
+            }
+          ]
+        },
+        {
+          "en": "Beijing has amazing things to see and interesting places to explore.",
+          "zh": "北京有令人惊叹的事物可看，还有有趣的地方可探索。",
+          "start": 137.143,
+          "end": 142.35500000000002,
+          "words": [
+            {
+              "word": "Beijing",
+              "start": 137.143,
+              "end": 137.5
+            },
+            {
+              "word": " has",
+              "start": 137.5,
+              "end": 137.92
+            },
+            {
+              "word": " amazing",
+              "start": 137.92,
+              "end": 138.58
+            },
+            {
+              "word": " things",
+              "start": 138.58,
+              "end": 139.04
+            },
+            {
+              "word": " to",
+              "start": 139.04,
+              "end": 139.24
+            },
+            {
+              "word": " see",
+              "start": 139.24,
+              "end": 139.64
             },
             {
               "word": " and",
-              "start": 124.19,
-              "end": 124.43
+              "start": 139.64,
+              "end": 139.94
             },
             {
-              "word": " the",
-              "start": 124.43,
-              "end": 124.59
+              "word": " interesting",
+              "start": 139.94,
+              "end": 140.62
             },
             {
-              "word": " teeth",
-              "start": 124.59,
-              "end": 124.99
+              "word": " places",
+              "start": 140.62,
+              "end": 141.26
             },
             {
-              "word": " were",
-              "start": 124.99,
-              "end": 125.19
+              "word": " to",
+              "start": 141.26,
+              "end": 141.62
             },
             {
-              "word": " sharp.",
-              "start": 125.19,
-              "end": 125.87
+              "word": " explore.",
+              "start": 141.62,
+              "end": 142.3
             }
           ]
         },
         {
-          "en": "People are still using it today.",
-          "zh": "直到今天，人们仍然在使用它。",
-          "start": 131.46,
-          "end": 133.64,
+          "en": "Nobody can be bored in Beijing.",
+          "zh": "没有人在北京会感到无聊。",
+          "start": 150.19,
+          "end": 152.405,
           "words": [
             {
-              "word": " People",
-              "start": 131.46,
-              "end": 131.8
+              "word": "Nobody",
+              "start": 150.19,
+              "end": 150.45
             },
             {
-              "word": " are",
-              "start": 131.8,
-              "end": 132.1
+              "word": " can",
+              "start": 150.45,
+              "end": 150.89
             },
             {
-              "word": " still",
-              "start": 132.1,
-              "end": 132.28
+              "word": " be",
+              "start": 150.89,
+              "end": 151.11
             },
             {
-              "word": " using",
-              "start": 132.28,
-              "end": 132.7
+              "word": " bored",
+              "start": 151.11,
+              "end": 151.59
             },
             {
-              "word": " it",
-              "start": 132.7,
-              "end": 133.02
+              "word": " in",
+              "start": 151.59,
+              "end": 151.89
             },
             {
-              "word": " today.",
-              "start": 133.02,
-              "end": 133.62
+              "word": " Beijing.",
+              "start": 151.89,
+              "end": 152.35
             }
           ]
         },
         {
-          "en": "Many inventions have a great influence around the world.",
-          "zh": "许多发明在世界各地产生了很大影响。",
-          "start": 137.05,
-          "end": 141.77,
+          "en": "Beijing is a very old city with a history of more than 3,000 years.",
+          "zh": "北京是一座非常古老的城市，有三千多年的历史。",
+          "start": 157.126,
+          "end": 162.945,
           "words": [
             {
-              "word": " Many",
-              "start": 137.05,
-              "end": 137.37
+              "word": "Beijing",
+              "start": 157.126,
+              "end": 157.43
             },
             {
-              "word": " inventions",
-              "start": 137.37,
-              "end": 138.01
-            },
-            {
-              "word": " have",
-              "start": 138.01,
-              "end": 138.59
+              "word": " is",
+              "start": 157.43,
+              "end": 157.77
             },
             {
               "word": " a",
-              "start": 138.59,
-              "end": 138.83
+              "start": 157.77,
+              "end": 158.01
             },
             {
-              "word": " great",
-              "start": 138.83,
-              "end": 139.15
+              "word": " very",
+              "start": 158.01,
+              "end": 158.39
             },
             {
-              "word": " influence",
-              "start": 139.15,
-              "end": 139.97
+              "word": " old",
+              "start": 158.39,
+              "end": 158.73
             },
             {
-              "word": " around",
-              "start": 139.97,
-              "end": 140.73
+              "word": " city",
+              "start": 158.73,
+              "end": 159.15
+            },
+            {
+              "word": " with",
+              "start": 159.15,
+              "end": 159.81
+            },
+            {
+              "word": " a",
+              "start": 159.81,
+              "end": 160.07
+            },
+            {
+              "word": " history",
+              "start": 160.07,
+              "end": 160.51
+            },
+            {
+              "word": " of",
+              "start": 160.51,
+              "end": 160.89
+            },
+            {
+              "word": " more",
+              "start": 160.89,
+              "end": 161.23
+            },
+            {
+              "word": " than",
+              "start": 161.23,
+              "end": 161.41
+            },
+            {
+              "word": " 3,000",
+              "start": 161.41,
+              "end": 162.35
+            },
+            {
+              "word": " years.",
+              "start": 162.35,
+              "end": 162.89
+            }
+          ]
+        },
+        {
+          "en": "It has been the capital of China for hundreds of years",
+          "zh": "它作为中国的首都已有数百年。",
+          "start": 172.884,
+          "end": 176.745,
+          "words": [
+            {
+              "word": "It",
+              "start": 172.884,
+              "end": 173.07
+            },
+            {
+              "word": " has",
+              "start": 173.07,
+              "end": 173.35
+            },
+            {
+              "word": " been",
+              "start": 173.35,
+              "end": 173.53
             },
             {
               "word": " the",
-              "start": 140.73,
-              "end": 141.03
+              "start": 173.53,
+              "end": 173.73
             },
             {
-              "word": " world.",
-              "start": 141.03,
-              "end": 141.73
+              "word": " capital",
+              "start": 173.73,
+              "end": 174.09
+            },
+            {
+              "word": " of",
+              "start": 174.09,
+              "end": 174.37
+            },
+            {
+              "word": " China",
+              "start": 174.37,
+              "end": 174.79
+            },
+            {
+              "word": " for",
+              "start": 174.79,
+              "end": 175.21
+            },
+            {
+              "word": " hundreds",
+              "start": 175.21,
+              "end": 175.85
+            },
+            {
+              "word": " of",
+              "start": 175.85,
+              "end": 176.17
+            },
+            {
+              "word": " years",
+              "start": 176.17,
+              "end": 176.69
+            }
+          ]
+        },
+        {
+          "en": "Today Beijing is one of the most modern cities in the world",
+          "zh": "如今，北京是世界上最现代化的城市之一。",
+          "start": 183.46,
+          "end": 188.275,
+          "words": [
+            {
+              "word": "Today",
+              "start": 183.46,
+              "end": 183.78
+            },
+            {
+              "word": " Beijing",
+              "start": 183.78,
+              "end": 184.32
+            },
+            {
+              "word": " is",
+              "start": 184.32,
+              "end": 184.74
+            },
+            {
+              "word": " one",
+              "start": 184.74,
+              "end": 185.06
+            },
+            {
+              "word": " of",
+              "start": 185.06,
+              "end": 185.32
+            },
+            {
+              "word": " the",
+              "start": 185.32,
+              "end": 185.54
+            },
+            {
+              "word": " most",
+              "start": 185.54,
+              "end": 185.94
+            },
+            {
+              "word": " modern",
+              "start": 185.94,
+              "end": 186.46
+            },
+            {
+              "word": " cities",
+              "start": 186.46,
+              "end": 186.96
+            },
+            {
+              "word": " in",
+              "start": 186.96,
+              "end": 187.44
+            },
+            {
+              "word": " the",
+              "start": 187.44,
+              "end": 187.66
+            },
+            {
+              "word": " world",
+              "start": 187.66,
+              "end": 188.22
+            }
+          ]
+        },
+        {
+          "en": "Then there is the national stadium, the star of the 2008 Olympic Games",
+          "zh": "还有国家体育场，它是2008年奥运会的明星建筑。",
+          "start": 194.82,
+          "end": 201.395,
+          "words": [
+            {
+              "word": "Then",
+              "start": 194.82,
+              "end": 195.06
+            },
+            {
+              "word": " there",
+              "start": 195.06,
+              "end": 195.38
+            },
+            {
+              "word": " is",
+              "start": 195.38,
+              "end": 195.7
+            },
+            {
+              "word": " the",
+              "start": 195.7,
+              "end": 195.92
+            },
+            {
+              "word": " national",
+              "start": 195.92,
+              "end": 196.42
+            },
+            {
+              "word": " stadium,",
+              "start": 196.42,
+              "end": 197.04
+            },
+            {
+              "word": " the",
+              "start": 197.54,
+              "end": 197.62
+            },
+            {
+              "word": " star",
+              "start": 197.62,
+              "end": 198.02
+            },
+            {
+              "word": " of",
+              "start": 198.02,
+              "end": 198.32
+            },
+            {
+              "word": " the",
+              "start": 198.32,
+              "end": 198.56
+            },
+            {
+              "word": " 2008",
+              "start": 198.56,
+              "end": 199.38
+            },
+            {
+              "word": " Olympic",
+              "start": 199.38,
+              "end": 200.58
+            },
+            {
+              "word": " Games",
+              "start": 200.58,
+              "end": 201.34
+            }
+          ]
+        },
+        {
+          "en": "It looks like a big bird's nest",
+          "zh": "它看起来像一个大鸟巢。",
+          "start": 212.111,
+          "end": 215.04500000000002,
+          "words": [
+            {
+              "word": "It",
+              "start": 212.111,
+              "end": 212.29
+            },
+            {
+              "word": " looks",
+              "start": 212.29,
+              "end": 212.77
+            },
+            {
+              "word": " like",
+              "start": 212.77,
+              "end": 213.11
+            },
+            {
+              "word": " a",
+              "start": 213.282,
+              "end": 213.47
+            },
+            {
+              "word": " big",
+              "start": 213.47,
+              "end": 213.97
+            },
+            {
+              "word": " bird's",
+              "start": 213.97,
+              "end": 214.57
+            },
+            {
+              "word": " nest",
+              "start": 214.57,
+              "end": 214.99
+            }
+          ]
+        },
+        {
+          "en": "No one should visit Beijing without trying Beijing roast duck.",
+          "zh": "游览北京，一定要尝尝北京烤鸭。",
+          "start": 221.7,
+          "end": 226.245,
+          "words": [
+            {
+              "word": "No",
+              "start": 221.7,
+              "end": 221.89
+            },
+            {
+              "word": " one",
+              "start": 221.89,
+              "end": 222.13
+            },
+            {
+              "word": " should",
+              "start": 222.13,
+              "end": 222.39
+            },
+            {
+              "word": " visit",
+              "start": 222.39,
+              "end": 222.85
+            },
+            {
+              "word": " Beijing",
+              "start": 222.85,
+              "end": 223.37
+            },
+            {
+              "word": " without",
+              "start": 223.37,
+              "end": 223.91
+            },
+            {
+              "word": " trying",
+              "start": 223.91,
+              "end": 224.67
+            },
+            {
+              "word": " Beijing",
+              "start": 224.67,
+              "end": 225.31
+            },
+            {
+              "word": " roast",
+              "start": 225.31,
+              "end": 225.75
+            },
+            {
+              "word": " duck.",
+              "start": 225.75,
+              "end": 226.19
+            }
+          ]
+        },
+        {
+          "en": "After walking around the city, you can enjoy a meal at a restaurant.",
+          "zh": "在城里游览之后，你可以在餐馆享用一顿饭。",
+          "start": 234.17,
+          "end": 239.285,
+          "words": [
+            {
+              "word": "After",
+              "start": 234.17,
+              "end": 234.41
+            },
+            {
+              "word": " walking",
+              "start": 234.41,
+              "end": 234.89
+            },
+            {
+              "word": " around",
+              "start": 234.89,
+              "end": 235.33
+            },
+            {
+              "word": " the",
+              "start": 235.33,
+              "end": 235.59
+            },
+            {
+              "word": " city,",
+              "start": 235.59,
+              "end": 235.87
+            },
+            {
+              "word": " you",
+              "start": 236.374,
+              "end": 236.51
+            },
+            {
+              "word": " can",
+              "start": 236.51,
+              "end": 236.75
+            },
+            {
+              "word": " enjoy",
+              "start": 236.75,
+              "end": 237.29
+            },
+            {
+              "word": " a",
+              "start": 237.29,
+              "end": 237.57
+            },
+            {
+              "word": " meal",
+              "start": 237.57,
+              "end": 238.07
+            },
+            {
+              "word": " at",
+              "start": 238.07,
+              "end": 238.45
+            },
+            {
+              "word": " a",
+              "start": 238.45,
+              "end": 238.59
+            },
+            {
+              "word": " restaurant.",
+              "start": 238.59,
+              "end": 239.23
             }
           ]
         }
@@ -989,187 +1336,187 @@
     {
       "id": "extension",
       "title": "拓展词汇",
-      "subtitle": "14 个单词 · 对照释义读",
+      "subtitle": "14 个单词 · 用原声点读",
       "items": [
         {
-          "en": "reduce",
-          "zh": "减少；降低",
-          "start": 145.64,
-          "end": 146.5,
+          "en": "speed",
+          "zh": "速度",
+          "start": 249.818,
+          "end": 250.185,
           "words": [
             {
-              "word": "reduce",
-              "start": 145.64,
-              "end": 146.5
+              "word": "speed",
+              "start": 249.818,
+              "end": 250.13
             }
           ]
         },
         {
-          "en": "remain",
-          "zh": "剩余；保持",
-          "start": 147.7,
-          "end": 148.65,
+          "en": "spirit",
+          "zh": "精神；心灵",
+          "start": 252.25,
+          "end": 252.625,
           "words": [
             {
-              "word": "remain",
-              "start": 147.7,
-              "end": 148.65
+              "word": "spirit",
+              "start": 252.25,
+              "end": 252.57
             }
           ]
         },
         {
-          "en": "remind",
-          "zh": "提醒；使想起",
-          "start": 149.75,
-          "end": 150.81,
+          "en": "spread",
+          "zh": "传播；蔓延",
+          "start": 254.82,
+          "end": 255.155,
           "words": [
             {
-              "word": "remind",
-              "start": 149.75,
-              "end": 150.81
+              "word": "spread",
+              "start": 254.82,
+              "end": 255.1
             }
           ]
         },
         {
-          "en": "repair",
-          "zh": "修理",
-          "start": 152.12,
-          "end": 153.1,
+          "en": "stage",
+          "zh": "舞台；阶段",
+          "start": 257.221,
+          "end": 257.515,
           "words": [
             {
-              "word": "repair",
-              "start": 152.12,
-              "end": 153.1
+              "word": "stage",
+              "start": 257.221,
+              "end": 257.46
             }
           ]
         },
         {
-          "en": "reply",
-          "zh": "回答；回复",
-          "start": 153.9,
-          "end": 154.86,
+          "en": "stamp",
+          "zh": "邮票；盖章",
+          "start": 259.413,
+          "end": 259.835,
           "words": [
             {
-              "word": "reply",
-              "start": 153.9,
-              "end": 154.86
+              "word": "stamp",
+              "start": 259.413,
+              "end": 259.78
             }
           ]
         },
         {
-          "en": "respect",
-          "zh": "尊敬；尊重",
-          "start": 155.71,
-          "end": 156.71,
+          "en": "steal",
+          "zh": "偷；窃取",
+          "start": 261.681,
+          "end": 262.415,
           "words": [
             {
-              "word": "respect",
-              "start": 155.71,
-              "end": 156.71
+              "word": "steal",
+              "start": 261.681,
+              "end": 262.36
             }
           ]
         },
         {
-          "en": "separate",
-          "zh": "分开；单独的（原声连续读两遍）",
-          "start": 157.66,
-          "end": 160.16,
+          "en": "standard",
+          "zh": "标准",
+          "start": 263.931,
+          "end": 264.455,
           "words": [
             {
-              "word": "separate",
-              "start": 157.66,
-              "end": 160.16
+              "word": "standard",
+              "start": 263.931,
+              "end": 264.4
             }
           ]
         },
         {
-          "en": "safety",
-          "zh": "安全",
-          "start": 161.16,
-          "end": 162.21,
+          "en": "sudden",
+          "zh": "突然的",
+          "start": 266.1,
+          "end": 266.535,
           "words": [
             {
-              "word": "safety",
-              "start": 161.16,
-              "end": 162.21
+              "word": "sudden",
+              "start": 266.1,
+              "end": 266.48
             }
           ]
         },
         {
-          "en": "score",
-          "zh": "得分；进球",
-          "start": 163.37,
-          "end": 164.15,
+          "en": "station",
+          "zh": "车站；电台",
+          "start": 267.88,
+          "end": 268.27500000000003,
           "words": [
             {
-              "word": "score",
-              "start": 163.37,
-              "end": 164.15
+              "word": "station",
+              "start": 267.88,
+              "end": 268.22
             }
           ]
         },
         {
-          "en": "screen",
-          "zh": "屏幕",
-          "start": 165.22,
-          "end": 166.03,
+          "en": "strict",
+          "zh": "严格的",
+          "start": 270.369,
+          "end": 270.855,
           "words": [
             {
-              "word": "screen",
-              "start": 165.22,
-              "end": 166.03
+              "word": "strict",
+              "start": 270.369,
+              "end": 270.8
             }
           ]
         },
         {
-          "en": "seem",
-          "zh": "似乎；好像",
-          "start": 167.05,
-          "end": 167.94,
+          "en": "straight",
+          "zh": "直的；径直地",
+          "start": 272.579,
+          "end": 273.075,
           "words": [
             {
-              "word": "seem",
-              "start": 167.05,
-              "end": 167.94
+              "word": "straight",
+              "start": 272.579,
+              "end": 273.02
             }
           ]
         },
         {
-          "en": "seldom",
-          "zh": "很少；不常",
-          "start": 169.11,
-          "end": 170.02,
+          "en": "stress",
+          "zh": "压力",
+          "start": 274.834,
+          "end": 275.175,
           "words": [
             {
-              "word": "seldom",
-              "start": 169.11,
-              "end": 170.02
+              "word": "stress",
+              "start": 274.834,
+              "end": 275.12
             }
           ]
         },
         {
-          "en": "serious",
-          "zh": "严肃的；认真的；严重的",
-          "start": 170.99,
-          "end": 171.81,
+          "en": "suffer",
+          "zh": "遭受；受苦",
+          "start": 276.638,
+          "end": 277.115,
           "words": [
             {
-              "word": "serious",
-              "start": 170.99,
-              "end": 171.81
+              "word": "suffer",
+              "start": 276.638,
+              "end": 277.06
             }
           ]
         },
         {
-          "en": "scare",
-          "zh": "使害怕；惊吓",
-          "start": 172.71,
-          "end": 173.35,
+          "en": "suppose",
+          "zh": "认为；推测；假定",
+          "start": 278.884,
+          "end": 279.21500000000003,
           "words": [
             {
-              "word": "scare",
-              "start": 172.71,
-              "end": 173.35
+              "word": "suppose",
+              "start": 278.884,
+              "end": 279.16
             }
           ]
         }
@@ -1178,607 +1525,537 @@
     {
       "id": "examples",
       "title": "拓展例句",
-      "subtitle": "14 句 · 在句子里记单词",
+      "subtitle": "14 句 · 放进句子里读熟",
       "items": [
         {
-          "en": "We need to reduce waste.",
-          "zh": "我们需要减少浪费。",
-          "start": 176.78,
-          "end": 179.53,
+          "en": "The car's speed is very fast",
+          "zh": "这辆汽车的速度很快。",
+          "start": 283.081,
+          "end": 285.27500000000003,
           "words": [
             {
-              "word": " We",
-              "start": 176.78,
-              "end": 177.1
+              "word": "The",
+              "start": 283.081,
+              "end": 283.2
+            },
+            {
+              "word": " car's",
+              "start": 283.2,
+              "end": 283.7
+            },
+            {
+              "word": " speed",
+              "start": 283.7,
+              "end": 284.14
+            },
+            {
+              "word": " is",
+              "start": 284.14,
+              "end": 284.42
+            },
+            {
+              "word": " very",
+              "start": 284.42,
+              "end": 284.74
+            },
+            {
+              "word": " fast",
+              "start": 284.74,
+              "end": 285.22
+            }
+          ]
+        },
+        {
+          "en": "We need to keep a good spirit",
+          "zh": "我们需要保持良好的精神状态。",
+          "start": 289.69,
+          "end": 291.975,
+          "words": [
+            {
+              "word": "We",
+              "start": 289.69,
+              "end": 289.88
             },
             {
               "word": " need",
-              "start": 177.1,
-              "end": 178.06
+              "start": 289.88,
+              "end": 290.06
             },
             {
               "word": " to",
-              "start": 178.06,
-              "end": 178.22
+              "start": 290.06,
+              "end": 290.32
             },
             {
-              "word": " reduce",
-              "start": 178.22,
-              "end": 178.84
-            },
-            {
-              "word": " waste.",
-              "start": 178.84,
-              "end": 179.52
-            }
-          ]
-        },
-        {
-          "en": "A few leaves remain on the tree.",
-          "zh": "树上还剩下几片叶子。",
-          "start": 183.1,
-          "end": 186.04,
-          "words": [
-            {
-              "word": " A",
-              "start": 183.1,
-              "end": 183.28
-            },
-            {
-              "word": " few",
-              "start": 183.28,
-              "end": 183.56
-            },
-            {
-              "word": " leaves",
-              "start": 183.56,
-              "end": 184.12
-            },
-            {
-              "word": " remain",
-              "start": 184.12,
-              "end": 184.74
-            },
-            {
-              "word": " on",
-              "start": 184.74,
-              "end": 185.28
-            },
-            {
-              "word": " the",
-              "start": 185.28,
-              "end": 185.42
-            },
-            {
-              "word": " tree.",
-              "start": 185.42,
-              "end": 186.0
-            }
-          ]
-        },
-        {
-          "en": "This song reminds me of my childhood.",
-          "zh": "这首歌让我想起了我的童年。",
-          "start": 190.45,
-          "end": 193.58,
-          "words": [
-            {
-              "word": " This",
-              "start": 190.45,
-              "end": 190.65
-            },
-            {
-              "word": " song",
-              "start": 190.65,
-              "end": 191.07
-            },
-            {
-              "word": " reminds",
-              "start": 191.07,
-              "end": 191.47
-            },
-            {
-              "word": " me",
-              "start": 191.47,
-              "end": 191.95
-            },
-            {
-              "word": " of",
-              "start": 191.95,
-              "end": 192.27
-            },
-            {
-              "word": " my",
-              "start": 192.27,
-              "end": 192.51
-            },
-            {
-              "word": " childhood.",
-              "start": 192.51,
-              "end": 192.97
-            }
-          ]
-        },
-        {
-          "en": "My dad can repair the broken bike.",
-          "zh": "我爸爸能修理这辆坏了的自行车。",
-          "start": 198.18,
-          "end": 201.19,
-          "words": [
-            {
-              "word": " My",
-              "start": 198.18,
-              "end": 198.44
-            },
-            {
-              "word": " dad",
-              "start": 198.44,
-              "end": 198.74
-            },
-            {
-              "word": " can",
-              "start": 198.74,
-              "end": 199.06
-            },
-            {
-              "word": " repair",
-              "start": 199.06,
-              "end": 199.58
-            },
-            {
-              "word": " the",
-              "start": 199.58,
-              "end": 199.84
-            },
-            {
-              "word": " broken",
-              "start": 199.84,
-              "end": 200.34
-            },
-            {
-              "word": " bike.",
-              "start": 200.34,
-              "end": 200.8
-            }
-          ]
-        },
-        {
-          "en": "She will reply to your letter tomorrow.",
-          "zh": "她明天会回复你的信。",
-          "start": 205.91,
-          "end": 208.81,
-          "words": [
-            {
-              "word": " She",
-              "start": 205.91,
-              "end": 206.19
-            },
-            {
-              "word": " will",
-              "start": 206.19,
-              "end": 206.39
-            },
-            {
-              "word": " reply",
-              "start": 206.39,
-              "end": 206.93
-            },
-            {
-              "word": " to",
-              "start": 206.93,
-              "end": 207.39
-            },
-            {
-              "word": " your",
-              "start": 207.39,
-              "end": 207.61
-            },
-            {
-              "word": " letter",
-              "start": 207.61,
-              "end": 207.89
-            },
-            {
-              "word": " tomorrow.",
-              "start": 207.89,
-              "end": 208.73
-            }
-          ]
-        },
-        {
-          "en": "Children should respect their parents.",
-          "zh": "孩子们应该尊重父母。",
-          "start": 212.93,
-          "end": 215.72,
-          "words": [
-            {
-              "word": " Children",
-              "start": 212.93,
-              "end": 213.35
-            },
-            {
-              "word": " should",
-              "start": 213.35,
-              "end": 213.71
-            },
-            {
-              "word": " respect",
-              "start": 213.71,
-              "end": 214.33
-            },
-            {
-              "word": " their",
-              "start": 214.33,
-              "end": 214.97
-            },
-            {
-              "word": " parents.",
-              "start": 214.97,
-              "end": 215.41
-            }
-          ]
-        },
-        {
-          "en": "We separate the clean clothes from the dirty ones.",
-          "zh": "我们把干净的衣服和脏衣服分开。",
-          "start": 220.47,
-          "end": 224.34,
-          "words": [
-            {
-              "word": " We",
-              "start": 220.47,
-              "end": 220.63
-            },
-            {
-              "word": " separate",
-              "start": 220.63,
-              "end": 221.11
-            },
-            {
-              "word": " the",
-              "start": 221.11,
-              "end": 221.67
-            },
-            {
-              "word": " clean",
-              "start": 221.67,
-              "end": 222.09
-            },
-            {
-              "word": " clothes",
-              "start": 222.09,
-              "end": 222.63
-            },
-            {
-              "word": " from",
-              "start": 222.63,
-              "end": 223.21
-            },
-            {
-              "word": " the",
-              "start": 223.21,
-              "end": 223.39
-            },
-            {
-              "word": " dirty",
-              "start": 223.39,
-              "end": 223.73
-            },
-            {
-              "word": " ones.",
-              "start": 223.73,
-              "end": 224.33
-            }
-          ]
-        },
-        {
-          "en": "Safety is the most important thing in life.",
-          "zh": "安全是生活中最重要的事情。",
-          "start": 228.92,
-          "end": 232.52,
-          "words": [
-            {
-              "word": " Safety",
-              "start": 228.92,
-              "end": 229.34
-            },
-            {
-              "word": " is",
-              "start": 229.34,
-              "end": 229.8
-            },
-            {
-              "word": " the",
-              "start": 229.8,
-              "end": 230.0
-            },
-            {
-              "word": " most",
-              "start": 230.0,
-              "end": 230.34
-            },
-            {
-              "word": " important",
-              "start": 230.34,
-              "end": 230.88
-            },
-            {
-              "word": " thing",
-              "start": 230.88,
-              "end": 231.62
-            },
-            {
-              "word": " in",
-              "start": 231.62,
-              "end": 231.94
-            },
-            {
-              "word": " life.",
-              "start": 231.94,
-              "end": 232.5
-            }
-          ]
-        },
-        {
-          "en": "He often scores goals in the match.",
-          "zh": "他经常在比赛中进球。",
-          "start": 237.0,
-          "end": 240.09,
-          "words": [
-            {
-              "word": " He",
-              "start": 237.0,
-              "end": 237.16
-            },
-            {
-              "word": " often",
-              "start": 237.16,
-              "end": 237.54
-            },
-            {
-              "word": " scores",
-              "start": 237.54,
-              "end": 238.12
-            },
-            {
-              "word": " goals",
-              "start": 238.12,
-              "end": 238.84
-            },
-            {
-              "word": " in",
-              "start": 238.84,
-              "end": 239.3
-            },
-            {
-              "word": " the",
-              "start": 239.3,
-              "end": 239.44
-            },
-            {
-              "word": " match.",
-              "start": 239.44,
-              "end": 239.72
-            }
-          ]
-        },
-        {
-          "en": "The movie on the screen is interesting.",
-          "zh": "屏幕上播放的电影很有趣。",
-          "start": 244.42,
-          "end": 247.76,
-          "words": [
-            {
-              "word": " The",
-              "start": 244.42,
-              "end": 245.16
-            },
-            {
-              "word": " movie",
-              "start": 245.16,
-              "end": 245.52
-            },
-            {
-              "word": " on",
-              "start": 245.52,
-              "end": 245.86
-            },
-            {
-              "word": " the",
-              "start": 245.86,
-              "end": 245.98
-            },
-            {
-              "word": " screen",
-              "start": 245.98,
-              "end": 246.36
-            },
-            {
-              "word": " is",
-              "start": 246.36,
-              "end": 246.72
-            },
-            {
-              "word": " interesting.",
-              "start": 246.72,
-              "end": 247.14
-            }
-          ]
-        },
-        {
-          "en": "She seems happy with her new toy.",
-          "zh": "她似乎很喜欢她的新玩具。",
-          "start": 252.27,
-          "end": 254.95,
-          "words": [
-            {
-              "word": " She",
-              "start": 252.27,
-              "end": 252.49
-            },
-            {
-              "word": " seems",
-              "start": 252.49,
-              "end": 252.83
-            },
-            {
-              "word": " happy",
-              "start": 252.83,
-              "end": 253.27
-            },
-            {
-              "word": " with",
-              "start": 253.27,
-              "end": 253.67
-            },
-            {
-              "word": " her",
-              "start": 253.67,
-              "end": 253.91
-            },
-            {
-              "word": " new",
-              "start": 253.91,
-              "end": 254.21
-            },
-            {
-              "word": " toy.",
-              "start": 254.21,
-              "end": 254.87
-            }
-          ]
-        },
-        {
-          "en": "They seldom go out on rainy days.",
-          "zh": "他们很少在下雨天出门。",
-          "start": 258.87,
-          "end": 261.54,
-          "words": [
-            {
-              "word": " They",
-              "start": 258.87,
-              "end": 259.05
-            },
-            {
-              "word": " seldom",
-              "start": 259.05,
-              "end": 259.51
-            },
-            {
-              "word": " go",
-              "start": 259.51,
-              "end": 259.95
-            },
-            {
-              "word": " out",
-              "start": 259.95,
-              "end": 260.41
-            },
-            {
-              "word": " on",
-              "start": 260.41,
-              "end": 260.69
-            },
-            {
-              "word": " rainy",
-              "start": 260.69,
-              "end": 260.99
-            },
-            {
-              "word": " days.",
-              "start": 260.99,
-              "end": 261.53
-            }
-          ]
-        },
-        {
-          "en": "He has a serious face when he works.",
-          "zh": "他工作时表情很严肃。",
-          "start": 266.27,
-          "end": 269.34,
-          "words": [
-            {
-              "word": " He",
-              "start": 266.27,
-              "end": 266.43
-            },
-            {
-              "word": " has",
-              "start": 266.43,
-              "end": 266.71
+              "word": " keep",
+              "start": 290.32,
+              "end": 290.76
             },
             {
               "word": " a",
-              "start": 266.71,
-              "end": 266.95
+              "start": 290.76,
+              "end": 291.02
             },
             {
-              "word": " serious",
-              "start": 266.95,
-              "end": 267.43
+              "word": " good",
+              "start": 291.02,
+              "end": 291.44
             },
             {
-              "word": " face",
-              "start": 267.43,
-              "end": 268.11
-            },
-            {
-              "word": " when",
-              "start": 268.11,
-              "end": 268.51
-            },
-            {
-              "word": " he",
-              "start": 268.51,
-              "end": 268.73
-            },
-            {
-              "word": " works.",
-              "start": 268.73,
-              "end": 269.33
+              "word": " spirit",
+              "start": 291.44,
+              "end": 291.92
             }
           ]
         },
         {
-          "en": "The loud noise scares the little cat.",
-          "zh": "巨大的噪音把小猫吓到了。",
-          "start": 274.6,
-          "end": 277.61,
+          "en": "The fire can spread quickly",
+          "zh": "火势会迅速蔓延。",
+          "start": 297.392,
+          "end": 299.245,
           "words": [
             {
-              "word": " The",
-              "start": 274.6,
-              "end": 274.76
+              "word": "The",
+              "start": 297.392,
+              "end": 297.51
             },
             {
-              "word": " loud",
-              "start": 274.76,
-              "end": 275.08
+              "word": " fire",
+              "start": 297.51,
+              "end": 297.87
             },
             {
-              "word": " noise",
-              "start": 275.08,
-              "end": 275.64
+              "word": " can",
+              "start": 297.87,
+              "end": 298.13
             },
             {
-              "word": " scares",
-              "start": 275.64,
-              "end": 276.24
+              "word": " spread",
+              "start": 298.13,
+              "end": 298.61
+            },
+            {
+              "word": " quickly",
+              "start": 298.61,
+              "end": 299.19
+            }
+          ]
+        },
+        {
+          "en": "She is singing on the stage",
+          "zh": "她正在舞台上唱歌。",
+          "start": 303.056,
+          "end": 305.015,
+          "words": [
+            {
+              "word": "She",
+              "start": 303.056,
+              "end": 303.26
+            },
+            {
+              "word": " is",
+              "start": 303.26,
+              "end": 303.42
+            },
+            {
+              "word": " singing",
+              "start": 303.42,
+              "end": 303.82
+            },
+            {
+              "word": " on",
+              "start": 303.82,
+              "end": 304.26
             },
             {
               "word": " the",
-              "start": 276.24,
-              "end": 276.64
+              "start": 304.26,
+              "end": 304.4
             },
             {
-              "word": " little",
-              "start": 276.64,
-              "end": 276.96
+              "word": " stage",
+              "start": 304.4,
+              "end": 304.96
+            }
+          ]
+        },
+        {
+          "en": "I have a new stamp",
+          "zh": "我有一枚新邮票。",
+          "start": 309.633,
+          "end": 311.005,
+          "words": [
+            {
+              "word": "I",
+              "start": 309.633,
+              "end": 309.77
             },
             {
-              "word": " cat.",
-              "start": 276.96,
-              "end": 277.6
+              "word": " have",
+              "start": 309.77,
+              "end": 310.01
+            },
+            {
+              "word": " a",
+              "start": 310.01,
+              "end": 310.21
+            },
+            {
+              "word": " new",
+              "start": 310.21,
+              "end": 310.41
+            },
+            {
+              "word": " stamp",
+              "start": 310.41,
+              "end": 310.95
+            }
+          ]
+        },
+        {
+          "en": "A thief tried to steal the money",
+          "zh": "一个小偷试图偷走这笔钱。",
+          "start": 315.215,
+          "end": 317.805,
+          "words": [
+            {
+              "word": "A",
+              "start": 315.215,
+              "end": 315.47
+            },
+            {
+              "word": " thief",
+              "start": 315.47,
+              "end": 315.93
+            },
+            {
+              "word": " tried",
+              "start": 315.93,
+              "end": 316.43
+            },
+            {
+              "word": " to",
+              "start": 316.43,
+              "end": 316.73
+            },
+            {
+              "word": " steal",
+              "start": 316.73,
+              "end": 317.23
+            },
+            {
+              "word": " the",
+              "start": 317.23,
+              "end": 317.45
+            },
+            {
+              "word": " money",
+              "start": 317.45,
+              "end": 317.75
+            }
+          ]
+        },
+        {
+          "en": "This is our standard rule.",
+          "zh": "这是我们的标准规则。",
+          "start": 324.561,
+          "end": 326.495,
+          "words": [
+            {
+              "word": "This",
+              "start": 324.561,
+              "end": 324.8
+            },
+            {
+              "word": " is",
+              "start": 324.8,
+              "end": 324.98
+            },
+            {
+              "word": " our",
+              "start": 324.98,
+              "end": 325.28
+            },
+            {
+              "word": " standard",
+              "start": 325.28,
+              "end": 325.84
+            },
+            {
+              "word": " rule.",
+              "start": 325.84,
+              "end": 326.44
+            }
+          ]
+        },
+        {
+          "en": "A sudden rain made us wet.",
+          "zh": "一场突如其来的雨把我们淋湿了。",
+          "start": 331.846,
+          "end": 333.725,
+          "words": [
+            {
+              "word": "A",
+              "start": 331.846,
+              "end": 331.99
+            },
+            {
+              "word": " sudden",
+              "start": 331.99,
+              "end": 332.33
+            },
+            {
+              "word": " rain",
+              "start": 332.33,
+              "end": 332.65
+            },
+            {
+              "word": " made",
+              "start": 332.65,
+              "end": 333.07
+            },
+            {
+              "word": " us",
+              "start": 333.07,
+              "end": 333.29
+            },
+            {
+              "word": " wet.",
+              "start": 333.29,
+              "end": 333.67
+            }
+          ]
+        },
+        {
+          "en": "My mom works at a radio station.",
+          "zh": "我妈妈在一家电台工作。",
+          "start": 338.411,
+          "end": 340.90500000000003,
+          "words": [
+            {
+              "word": "My",
+              "start": 338.411,
+              "end": 338.59
+            },
+            {
+              "word": " mom",
+              "start": 338.59,
+              "end": 338.97
+            },
+            {
+              "word": " works",
+              "start": 338.97,
+              "end": 339.39
+            },
+            {
+              "word": " at",
+              "start": 339.39,
+              "end": 339.75
+            },
+            {
+              "word": " a",
+              "start": 339.75,
+              "end": 339.97
+            },
+            {
+              "word": " radio",
+              "start": 339.97,
+              "end": 340.29
+            },
+            {
+              "word": " station.",
+              "start": 340.29,
+              "end": 340.85
+            }
+          ]
+        },
+        {
+          "en": "Our teacher is strict with us.",
+          "zh": "我们的老师对我们要求严格。",
+          "start": 346.84,
+          "end": 349.255,
+          "words": [
+            {
+              "word": "Our",
+              "start": 346.84,
+              "end": 347.16
+            },
+            {
+              "word": " teacher",
+              "start": 347.16,
+              "end": 347.6
+            },
+            {
+              "word": " is",
+              "start": 347.6,
+              "end": 348.0
+            },
+            {
+              "word": " strict",
+              "start": 348.0,
+              "end": 348.52
+            },
+            {
+              "word": " with",
+              "start": 348.52,
+              "end": 348.86
+            },
+            {
+              "word": " us.",
+              "start": 348.86,
+              "end": 349.2
+            }
+          ]
+        },
+        {
+          "en": "Go straight and you will see the park.",
+          "zh": "一直往前走，你就会看到公园。",
+          "start": 356.038,
+          "end": 358.305,
+          "words": [
+            {
+              "word": "Go",
+              "start": 356.038,
+              "end": 356.17
+            },
+            {
+              "word": " straight",
+              "start": 356.17,
+              "end": 356.59
+            },
+            {
+              "word": " and",
+              "start": 356.59,
+              "end": 357.03
+            },
+            {
+              "word": " you",
+              "start": 357.03,
+              "end": 357.29
+            },
+            {
+              "word": " will",
+              "start": 357.29,
+              "end": 357.43
+            },
+            {
+              "word": " see",
+              "start": 357.43,
+              "end": 357.67
+            },
+            {
+              "word": " the",
+              "start": 357.67,
+              "end": 357.83
+            },
+            {
+              "word": " park.",
+              "start": 357.83,
+              "end": 358.25
+            }
+          ]
+        },
+        {
+          "en": "Too much work brings stress.",
+          "zh": "太多工作会带来压力。",
+          "start": 363.397,
+          "end": 365.265,
+          "words": [
+            {
+              "word": "Too",
+              "start": 363.397,
+              "end": 363.53
+            },
+            {
+              "word": " much",
+              "start": 363.53,
+              "end": 363.83
+            },
+            {
+              "word": " work",
+              "start": 363.83,
+              "end": 364.17
+            },
+            {
+              "word": " brings",
+              "start": 364.17,
+              "end": 364.63
+            },
+            {
+              "word": " stress.",
+              "start": 364.63,
+              "end": 365.21
+            }
+          ]
+        },
+        {
+          "en": "Many people suffer from hunger.",
+          "zh": "许多人遭受饥饿。",
+          "start": 371.038,
+          "end": 373.005,
+          "words": [
+            {
+              "word": "Many",
+              "start": 371.038,
+              "end": 371.29
+            },
+            {
+              "word": " people",
+              "start": 371.29,
+              "end": 371.71
+            },
+            {
+              "word": " suffer",
+              "start": 371.71,
+              "end": 372.13
+            },
+            {
+              "word": " from",
+              "start": 372.13,
+              "end": 372.49
+            },
+            {
+              "word": " hunger.",
+              "start": 372.49,
+              "end": 372.95
+            }
+          ]
+        },
+        {
+          "en": "I suppose he will come soon",
+          "zh": "我想他很快就会来。",
+          "start": 377.426,
+          "end": 380.225,
+          "words": [
+            {
+              "word": "I",
+              "start": 377.426,
+              "end": 377.57
+            },
+            {
+              "word": " suppose",
+              "start": 377.57,
+              "end": 377.99
+            },
+            {
+              "word": " he",
+              "start": 377.99,
+              "end": 378.79
+            },
+            {
+              "word": " will",
+              "start": 378.79,
+              "end": 379.11
+            },
+            {
+              "word": " come",
+              "start": 379.11,
+              "end": 379.45
+            },
+            {
+              "word": " soon",
+              "start": 379.45,
+              "end": 380.17
             }
           ]
         }
