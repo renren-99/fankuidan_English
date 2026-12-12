@@ -1,0 +1,1573 @@
+{
+  "sections": [
+    {
+      "id": "words",
+      "title": "课内单词",
+      "subtitle": "5 个单词 · 城市与工业",
+      "items": [
+        {
+          "en": "area",
+          "zh": "区域；地区 n.",
+          "start": 0.425,
+          "end": 1.237,
+          "words": [
+            {
+              "word": "area",
+              "start": 0.45,
+              "end": 1.087
+            }
+          ]
+        },
+        {
+          "en": "ship",
+          "zh": "大船；轮船 n.",
+          "start": 2.947,
+          "end": 3.672,
+          "words": [
+            {
+              "word": "ship",
+              "start": 2.972,
+              "end": 3.522
+            }
+          ]
+        },
+        {
+          "en": "megacity",
+          "zh": "超大城市 n.",
+          "start": 5.481,
+          "end": 6.557,
+          "words": [
+            {
+              "word": "megacity",
+              "start": 5.506,
+              "end": 6.407
+            }
+          ]
+        },
+        {
+          "en": "factory",
+          "zh": "工厂 n.",
+          "start": 8.004,
+          "end": 8.929,
+          "words": [
+            {
+              "word": "factory",
+              "start": 8.029,
+              "end": 8.779
+            }
+          ]
+        },
+        {
+          "en": "factories",
+          "zh": "工厂（factory 的复数）n.",
+          "start": 10.526,
+          "end": 11.588,
+          "words": [
+            {
+              "word": "factories",
+              "start": 10.551,
+              "end": 11.438
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "phrases",
+      "title": "重点词组",
+      "subtitle": "6 个词组 · 城市生活",
+      "items": [
+        {
+          "en": "thousands of",
+          "zh": "成千上万的",
+          "start": 13.06,
+          "end": 14.26,
+          "words": [
+            {
+              "word": "thousands",
+              "start": 13.085,
+              "end": 13.698
+            },
+            {
+              "word": " of",
+              "start": 13.71,
+              "end": 14.11
+            }
+          ]
+        },
+        {
+          "en": "take a trip",
+          "zh": "去旅行",
+          "start": 15.57,
+          "end": 16.62,
+          "words": [
+            {
+              "word": "take",
+              "start": 15.595,
+              "end": 15.857
+            },
+            {
+              "word": " a",
+              "start": 15.869,
+              "end": 15.944
+            },
+            {
+              "word": " trip",
+              "start": 15.957,
+              "end": 16.47
+            }
+          ]
+        },
+        {
+          "en": "go to libraries",
+          "zh": "去图书馆",
+          "start": 18.079,
+          "end": 19.504,
+          "words": [
+            {
+              "word": "go",
+              "start": 18.104,
+              "end": 18.341
+            },
+            {
+              "word": " to",
+              "start": 18.354,
+              "end": 18.492
+            },
+            {
+              "word": " libraries",
+              "start": 18.504,
+              "end": 19.354
+            }
+          ]
+        },
+        {
+          "en": "watch shows",
+          "zh": "观看表演",
+          "start": 20.601,
+          "end": 21.789,
+          "words": [
+            {
+              "word": "watch",
+              "start": 20.626,
+              "end": 21.014
+            },
+            {
+              "word": " shows",
+              "start": 21.026,
+              "end": 21.639
+            }
+          ]
+        },
+        {
+          "en": "the Pearl River",
+          "zh": "珠江",
+          "start": 23.16,
+          "end": 24.398,
+          "words": [
+            {
+              "word": "the",
+              "start": 23.185,
+              "end": 23.31
+            },
+            {
+              "word": " Pearl",
+              "start": 23.323,
+              "end": 23.748
+            },
+            {
+              "word": " River",
+              "start": 23.76,
+              "end": 24.248
+            }
+          ]
+        },
+        {
+          "en": "keep doing",
+          "zh": "一直做……",
+          "start": 25.645,
+          "end": 26.658,
+          "words": [
+            {
+              "word": "keep",
+              "start": 25.67,
+              "end": 25.995
+            },
+            {
+              "word": " doing",
+              "start": 26.008,
+              "end": 26.508
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentences",
+      "title": "课内句子",
+      "subtitle": "10 组句子 · 较长句按意思分开跟读",
+      "items": [
+        {
+          "en": "What do you like about the city?",
+          "zh": "你喜欢这座城市什么？",
+          "start": 28.167,
+          "end": 30.042,
+          "words": [
+            {
+              "word": "What",
+              "start": 28.192,
+              "end": 28.442
+            },
+            {
+              "word": " do",
+              "start": 28.454,
+              "end": 28.529
+            },
+            {
+              "word": " you",
+              "start": 28.542,
+              "end": 28.642
+            },
+            {
+              "word": " like",
+              "start": 28.654,
+              "end": 28.917
+            },
+            {
+              "word": " about",
+              "start": 28.929,
+              "end": 29.255
+            },
+            {
+              "word": " the",
+              "start": 29.267,
+              "end": 29.367
+            },
+            {
+              "word": " city?",
+              "start": 29.38,
+              "end": 29.892
+            }
+          ]
+        },
+        {
+          "en": "There are museums in the city.",
+          "zh": "在城市里有博物馆。",
+          "start": 31.038,
+          "end": 32.963,
+          "words": [
+            {
+              "word": "There",
+              "start": 31.063,
+              "end": 31.188
+            },
+            {
+              "word": " are",
+              "start": 31.201,
+              "end": 31.326
+            },
+            {
+              "word": " museums",
+              "start": 31.338,
+              "end": 32.063
+            },
+            {
+              "word": " in",
+              "start": 32.076,
+              "end": 32.188
+            },
+            {
+              "word": " the",
+              "start": 32.201,
+              "end": 32.301
+            },
+            {
+              "word": " city.",
+              "start": 32.313,
+              "end": 32.813
+            }
+          ]
+        },
+        {
+          "en": "We can visit museums and find",
+          "zh": "我们可以参观博物馆，并找到……",
+          "start": 33.945,
+          "end": 36.332,
+          "words": [
+            {
+              "word": "We",
+              "start": 33.97,
+              "end": 34.107
+            },
+            {
+              "word": " can",
+              "start": 34.12,
+              "end": 34.332
+            },
+            {
+              "word": " visit",
+              "start": 34.345,
+              "end": 34.707
+            },
+            {
+              "word": " museums",
+              "start": 34.72,
+              "end": 35.407
+            },
+            {
+              "word": " and",
+              "start": 35.419,
+              "end": 35.569
+            },
+            {
+              "word": " find",
+              "start": 35.582,
+              "end": 36.182
+            }
+          ]
+        },
+        {
+          "en": "many famous works of art there.",
+          "zh": "那里的许多著名艺术作品。",
+          "start": 37.294,
+          "end": 39.344,
+          "words": [
+            {
+              "word": "many",
+              "start": 37.319,
+              "end": 37.644
+            },
+            {
+              "word": " famous",
+              "start": 37.657,
+              "end": 38.107
+            },
+            {
+              "word": " works",
+              "start": 38.119,
+              "end": 38.469
+            },
+            {
+              "word": " of",
+              "start": 38.482,
+              "end": 38.582
+            },
+            {
+              "word": " art",
+              "start": 38.594,
+              "end": 38.857
+            },
+            {
+              "word": " there.",
+              "start": 38.869,
+              "end": 39.194
+            }
+          ]
+        },
+        {
+          "en": "Which city do you live in?",
+          "zh": "你住在哪个城市？",
+          "start": 40.333,
+          "end": 42.008,
+          "words": [
+            {
+              "word": "Which",
+              "start": 40.358,
+              "end": 40.657
+            },
+            {
+              "word": " city",
+              "start": 40.67,
+              "end": 41.02
+            },
+            {
+              "word": " do",
+              "start": 41.032,
+              "end": 41.145
+            },
+            {
+              "word": " you",
+              "start": 41.157,
+              "end": 41.282
+            },
+            {
+              "word": " live",
+              "start": 41.295,
+              "end": 41.532
+            },
+            {
+              "word": " in?",
+              "start": 41.545,
+              "end": 41.858
+            }
+          ]
+        },
+        {
+          "en": "What do you know about it?",
+          "zh": "对于它，你了解什么？",
+          "start": 42.961,
+          "end": 44.561,
+          "words": [
+            {
+              "word": "What",
+              "start": 42.986,
+              "end": 43.248
+            },
+            {
+              "word": " do",
+              "start": 43.261,
+              "end": 43.336
+            },
+            {
+              "word": " you",
+              "start": 43.349,
+              "end": 43.449
+            },
+            {
+              "word": " know",
+              "start": 43.461,
+              "end": 43.661
+            },
+            {
+              "word": " about",
+              "start": 43.674,
+              "end": 44.036
+            },
+            {
+              "word": " it?",
+              "start": 44.049,
+              "end": 44.411
+            }
+          ]
+        },
+        {
+          "en": "A small town sits on the",
+          "zh": "一座小镇坐落在……",
+          "start": 45.519,
+          "end": 47.319,
+          "words": [
+            {
+              "word": "A",
+              "start": 45.544,
+              "end": 45.632
+            },
+            {
+              "word": " small",
+              "start": 45.645,
+              "end": 45.995
+            },
+            {
+              "word": " town",
+              "start": 46.007,
+              "end": 46.395
+            },
+            {
+              "word": " sits",
+              "start": 46.407,
+              "end": 46.707
+            },
+            {
+              "word": " on",
+              "start": 46.72,
+              "end": 46.895
+            },
+            {
+              "word": " the",
+              "start": 46.907,
+              "end": 47.169
+            }
+          ]
+        },
+        {
+          "en": "mouth of the Pearl River.",
+          "zh": "珠江入海口。",
+          "start": 48.307,
+          "end": 49.919,
+          "words": [
+            {
+              "word": "mouth",
+              "start": 48.332,
+              "end": 48.669
+            },
+            {
+              "word": " of",
+              "start": 48.681,
+              "end": 48.794
+            },
+            {
+              "word": " the",
+              "start": 48.806,
+              "end": 48.919
+            },
+            {
+              "word": " Pearl",
+              "start": 48.931,
+              "end": 49.294
+            },
+            {
+              "word": " River.",
+              "start": 49.306,
+              "end": 49.769
+            }
+          ]
+        },
+        {
+          "en": "Workers work hard in the factories.",
+          "zh": "工人们在工厂努力工作。",
+          "start": 50.9,
+          "end": 53.25,
+          "words": [
+            {
+              "word": "Workers",
+              "start": 50.925,
+              "end": 51.4
+            },
+            {
+              "word": " work",
+              "start": 51.413,
+              "end": 51.738
+            },
+            {
+              "word": " hard",
+              "start": 51.75,
+              "end": 52.063
+            },
+            {
+              "word": " in",
+              "start": 52.075,
+              "end": 52.175
+            },
+            {
+              "word": " the",
+              "start": 52.188,
+              "end": 52.275
+            },
+            {
+              "word": " factories.",
+              "start": 52.288,
+              "end": 53.1
+            }
+          ]
+        },
+        {
+          "en": "They have a better life in Shenzhen.",
+          "zh": "他们在深圳拥有更好的生活。",
+          "start": 54.213,
+          "end": 56.326,
+          "words": [
+            {
+              "word": "They",
+              "start": 54.238,
+              "end": 54.376
+            },
+            {
+              "word": " have",
+              "start": 54.389,
+              "end": 54.601
+            },
+            {
+              "word": " a",
+              "start": 54.613,
+              "end": 54.701
+            },
+            {
+              "word": " better",
+              "start": 54.713,
+              "end": 55.014
+            },
+            {
+              "word": " life",
+              "start": 55.026,
+              "end": 55.376
+            },
+            {
+              "word": " in",
+              "start": 55.389,
+              "end": 55.514
+            },
+            {
+              "word": " Shenzhen.",
+              "start": 55.526,
+              "end": 56.176
+            }
+          ]
+        },
+        {
+          "en": "Shenzhen keeps growing.",
+          "zh": "深圳一直在成长。",
+          "start": 57.287,
+          "end": 58.95,
+          "words": [
+            {
+              "word": "Shenzhen",
+              "start": 57.312,
+              "end": 57.9
+            },
+            {
+              "word": " keeps",
+              "start": 57.913,
+              "end": 58.238
+            },
+            {
+              "word": " growing.",
+              "start": 58.25,
+              "end": 58.8
+            }
+          ]
+        },
+        {
+          "en": "Today it is full of",
+          "zh": "如今这里到处都是……",
+          "start": 59.905,
+          "end": 61.443,
+          "words": [
+            {
+              "word": "Today",
+              "start": 59.93,
+              "end": 60.38
+            },
+            {
+              "word": " it",
+              "start": 60.393,
+              "end": 60.555
+            },
+            {
+              "word": " is",
+              "start": 60.568,
+              "end": 60.73
+            },
+            {
+              "word": " full",
+              "start": 60.743,
+              "end": 60.956
+            },
+            {
+              "word": " of",
+              "start": 60.968,
+              "end": 61.293
+            }
+          ]
+        },
+        {
+          "en": "modern buildings and green spaces.",
+          "zh": "现代化建筑和绿地。",
+          "start": 62.44,
+          "end": 64.94,
+          "words": [
+            {
+              "word": "modern",
+              "start": 62.465,
+              "end": 62.865
+            },
+            {
+              "word": " buildings",
+              "start": 62.878,
+              "end": 63.515
+            },
+            {
+              "word": " and",
+              "start": 63.528,
+              "end": 63.69
+            },
+            {
+              "word": " green",
+              "start": 63.703,
+              "end": 64.028
+            },
+            {
+              "word": " spaces.",
+              "start": 64.04,
+              "end": 64.79
+            }
+          ]
+        },
+        {
+          "en": "What was your city like in the past?",
+          "zh": "你的城市在过去是什么样的？",
+          "start": 65.922,
+          "end": 68.185,
+          "words": [
+            {
+              "word": "What",
+              "start": 65.947,
+              "end": 66.172
+            },
+            {
+              "word": " was",
+              "start": 66.184,
+              "end": 66.335
+            },
+            {
+              "word": " your",
+              "start": 66.347,
+              "end": 66.497
+            },
+            {
+              "word": " city",
+              "start": 66.51,
+              "end": 66.897
+            },
+            {
+              "word": " like",
+              "start": 66.91,
+              "end": 67.172
+            },
+            {
+              "word": " in",
+              "start": 67.184,
+              "end": 67.285
+            },
+            {
+              "word": " the",
+              "start": 67.297,
+              "end": 67.397
+            },
+            {
+              "word": " past?",
+              "start": 67.41,
+              "end": 68.035
+            }
+          ]
+        },
+        {
+          "en": "It kept the city safe.",
+          "zh": "它保护这座城市安全。",
+          "start": 69.139,
+          "end": 70.876,
+          "words": [
+            {
+              "word": "It",
+              "start": 69.164,
+              "end": 69.376
+            },
+            {
+              "word": " kept",
+              "start": 69.389,
+              "end": 69.739
+            },
+            {
+              "word": " the",
+              "start": 69.751,
+              "end": 69.851
+            },
+            {
+              "word": " city",
+              "start": 69.864,
+              "end": 70.176
+            },
+            {
+              "word": " safe.",
+              "start": 70.189,
+              "end": 70.726
+            }
+          ]
+        },
+        {
+          "en": "They make the city a great place.",
+          "zh": "他们让这个城市成为一个很棒的地方。",
+          "start": 71.829,
+          "end": 73.967,
+          "words": [
+            {
+              "word": "They",
+              "start": 71.854,
+              "end": 72.054
+            },
+            {
+              "word": " make",
+              "start": 72.067,
+              "end": 72.317
+            },
+            {
+              "word": " the",
+              "start": 72.329,
+              "end": 72.429
+            },
+            {
+              "word": " city",
+              "start": 72.442,
+              "end": 72.829
+            },
+            {
+              "word": " a",
+              "start": 72.842,
+              "end": 72.904
+            },
+            {
+              "word": " great",
+              "start": 72.916,
+              "end": 73.242
+            },
+            {
+              "word": " place.",
+              "start": 73.254,
+              "end": 73.817
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extension",
+      "title": "拓展词汇",
+      "subtitle": "14 个单词 · 拓展词汇十一",
+      "items": [
+        {
+          "en": "trade",
+          "zh": "贸易；交易 n. & v.",
+          "start": 74.916,
+          "end": 75.691,
+          "words": [
+            {
+              "word": "trade",
+              "start": 74.941,
+              "end": 75.541
+            }
+          ]
+        },
+        {
+          "en": "tradition",
+          "zh": "传统 n.",
+          "start": 77.462,
+          "end": 78.375,
+          "words": [
+            {
+              "word": "tradition",
+              "start": 77.487,
+              "end": 78.225
+            }
+          ]
+        },
+        {
+          "en": "traffic",
+          "zh": "交通 n.",
+          "start": 79.959,
+          "end": 80.86,
+          "words": [
+            {
+              "word": "traffic",
+              "start": 79.984,
+              "end": 80.71
+            }
+          ]
+        },
+        {
+          "en": "training",
+          "zh": "训练 n.",
+          "start": 82.507,
+          "end": 83.307,
+          "words": [
+            {
+              "word": "training",
+              "start": 82.532,
+              "end": 83.157
+            }
+          ]
+        },
+        {
+          "en": "treasure",
+          "zh": "珍宝；财富 n.；珍视 v.",
+          "start": 84.991,
+          "end": 85.816,
+          "words": [
+            {
+              "word": "treasure",
+              "start": 85.016,
+              "end": 85.666
+            }
+          ]
+        },
+        {
+          "en": "translate",
+          "zh": "翻译 v.",
+          "start": 87.525,
+          "end": 88.601,
+          "words": [
+            {
+              "word": "translate",
+              "start": 87.55,
+              "end": 88.451
+            }
+          ]
+        },
+        {
+          "en": "treat",
+          "zh": "招待；治疗 v.；招待 n.",
+          "start": 90.072,
+          "end": 90.797,
+          "words": [
+            {
+              "word": "treat",
+              "start": 90.097,
+              "end": 90.647
+            }
+          ]
+        },
+        {
+          "en": "tiny",
+          "zh": "极小的；微小的 adj.",
+          "start": 92.569,
+          "end": 93.257,
+          "words": [
+            {
+              "word": "tiny",
+              "start": 92.594,
+              "end": 93.107
+            }
+          ]
+        },
+        {
+          "en": "trust",
+          "zh": "信任；信赖 v. & n.",
+          "start": 95.117,
+          "end": 95.904,
+          "words": [
+            {
+              "word": "trust",
+              "start": 95.142,
+              "end": 95.754
+            }
+          ]
+        },
+        {
+          "en": "universe",
+          "zh": "宇宙 n.",
+          "start": 97.613,
+          "end": 98.613,
+          "words": [
+            {
+              "word": "universe",
+              "start": 97.638,
+              "end": 98.463
+            }
+          ]
+        },
+        {
+          "en": "total",
+          "zh": "总数 n.；总的；全体的 adj.",
+          "start": 100.135,
+          "end": 100.935,
+          "words": [
+            {
+              "word": "total",
+              "start": 100.16,
+              "end": 100.785
+            }
+          ]
+        },
+        {
+          "en": "tofu",
+          "zh": "豆腐 n.",
+          "start": 102.645,
+          "end": 103.532,
+          "words": [
+            {
+              "word": "tofu",
+              "start": 102.67,
+              "end": 103.382
+            }
+          ]
+        },
+        {
+          "en": "university",
+          "zh": "（综合性）大学 n.",
+          "start": 105.179,
+          "end": 106.367,
+          "words": [
+            {
+              "word": "university",
+              "start": 105.204,
+              "end": 106.217
+            }
+          ]
+        },
+        {
+          "en": "unless",
+          "zh": "如果不；除非 conj.",
+          "start": 107.702,
+          "end": 108.577,
+          "words": [
+            {
+              "word": "unless",
+              "start": 107.727,
+              "end": 108.427
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "拓展例句",
+      "subtitle": "14 句 · 在句子中记单词",
+      "items": [
+        {
+          "en": "They trade food with their neighbors.",
+          "zh": "他们和邻居交换食物。",
+          "start": 110.211,
+          "end": 112.286,
+          "words": [
+            {
+              "word": "They",
+              "start": 110.236,
+              "end": 110.448
+            },
+            {
+              "word": " trade",
+              "start": 110.461,
+              "end": 110.836
+            },
+            {
+              "word": " food",
+              "start": 110.849,
+              "end": 111.173
+            },
+            {
+              "word": " with",
+              "start": 111.186,
+              "end": 111.323
+            },
+            {
+              "word": " their",
+              "start": 111.336,
+              "end": 111.474
+            },
+            {
+              "word": " neighbors.",
+              "start": 111.486,
+              "end": 112.136
+            }
+          ]
+        },
+        {
+          "en": "We love our family tradition.",
+          "zh": "我们热爱我们的家庭传统。",
+          "start": 113.275,
+          "end": 115.225,
+          "words": [
+            {
+              "word": "We",
+              "start": 113.3,
+              "end": 113.437
+            },
+            {
+              "word": " love",
+              "start": 113.45,
+              "end": 113.725
+            },
+            {
+              "word": " our",
+              "start": 113.737,
+              "end": 113.9
+            },
+            {
+              "word": " family",
+              "start": 113.912,
+              "end": 114.35
+            },
+            {
+              "word": " tradition.",
+              "start": 114.362,
+              "end": 115.075
+            }
+          ]
+        },
+        {
+          "en": "There is heavy traffic on the road.",
+          "zh": "路上交通很拥堵。",
+          "start": 116.205,
+          "end": 118.242,
+          "words": [
+            {
+              "word": "There",
+              "start": 116.23,
+              "end": 116.379
+            },
+            {
+              "word": " is",
+              "start": 116.392,
+              "end": 116.555
+            },
+            {
+              "word": " heavy",
+              "start": 116.567,
+              "end": 116.879
+            },
+            {
+              "word": " traffic",
+              "start": 116.892,
+              "end": 117.367
+            },
+            {
+              "word": " on",
+              "start": 117.379,
+              "end": 117.504
+            },
+            {
+              "word": " the",
+              "start": 117.517,
+              "end": 117.605
+            },
+            {
+              "word": " road.",
+              "start": 117.617,
+              "end": 118.092
+            }
+          ]
+        },
+        {
+          "en": "She gets training every week.",
+          "zh": "她每周都接受培训。",
+          "start": 119.205,
+          "end": 121.205,
+          "words": [
+            {
+              "word": "She",
+              "start": 119.23,
+              "end": 119.418
+            },
+            {
+              "word": " gets",
+              "start": 119.43,
+              "end": 119.706
+            },
+            {
+              "word": " training",
+              "start": 119.718,
+              "end": 120.268
+            },
+            {
+              "word": " every",
+              "start": 120.28,
+              "end": 120.53
+            },
+            {
+              "word": " week.",
+              "start": 120.543,
+              "end": 121.055
+            }
+          ]
+        },
+        {
+          "en": "My grandma has a special treasure.",
+          "zh": "我的奶奶有一件特别的珍宝。",
+          "start": 122.159,
+          "end": 124.41,
+          "words": [
+            {
+              "word": "My",
+              "start": 122.184,
+              "end": 122.372
+            },
+            {
+              "word": " grandma",
+              "start": 122.385,
+              "end": 122.922
+            },
+            {
+              "word": " has",
+              "start": 122.934,
+              "end": 123.16
+            },
+            {
+              "word": " a",
+              "start": 123.172,
+              "end": 123.234
+            },
+            {
+              "word": " special",
+              "start": 123.247,
+              "end": 123.697
+            },
+            {
+              "word": " treasure.",
+              "start": 123.71,
+              "end": 124.26
+            }
+          ]
+        },
+        {
+          "en": "He can translate English into Chinese.",
+          "zh": "他能把英语翻译成汉语。",
+          "start": 125.403,
+          "end": 128.115,
+          "words": [
+            {
+              "word": "He",
+              "start": 125.428,
+              "end": 125.54
+            },
+            {
+              "word": " can",
+              "start": 125.553,
+              "end": 125.715
+            },
+            {
+              "word": " translate",
+              "start": 125.728,
+              "end": 126.403
+            },
+            {
+              "word": " English",
+              "start": 126.415,
+              "end": 126.853
+            },
+            {
+              "word": " into",
+              "start": 126.865,
+              "end": 127.228
+            },
+            {
+              "word": " Chinese.",
+              "start": 127.24,
+              "end": 127.965
+            }
+          ]
+        },
+        {
+          "en": "My mom will treat us to ice cream.",
+          "zh": "我妈妈要请我们吃冰淇淋。",
+          "start": 129.088,
+          "end": 131.388,
+          "words": [
+            {
+              "word": "My",
+              "start": 129.113,
+              "end": 129.288
+            },
+            {
+              "word": " mom",
+              "start": 129.3,
+              "end": 129.65
+            },
+            {
+              "word": " will",
+              "start": 129.663,
+              "end": 129.813
+            },
+            {
+              "word": " treat",
+              "start": 129.826,
+              "end": 130.125
+            },
+            {
+              "word": " us",
+              "start": 130.138,
+              "end": 130.3
+            },
+            {
+              "word": " to",
+              "start": 130.313,
+              "end": 130.463
+            },
+            {
+              "word": " ice",
+              "start": 130.476,
+              "end": 130.763
+            },
+            {
+              "word": " cream.",
+              "start": 130.775,
+              "end": 131.238
+            }
+          ]
+        },
+        {
+          "en": "A tiny bird sits on the window.",
+          "zh": "一只小鸟落在窗户上。",
+          "start": 132.354,
+          "end": 134.554,
+          "words": [
+            {
+              "word": "A",
+              "start": 132.379,
+              "end": 132.466
+            },
+            {
+              "word": " tiny",
+              "start": 132.479,
+              "end": 132.879
+            },
+            {
+              "word": " bird",
+              "start": 132.891,
+              "end": 133.304
+            },
+            {
+              "word": " sits",
+              "start": 133.316,
+              "end": 133.617
+            },
+            {
+              "word": " on",
+              "start": 133.629,
+              "end": 133.754
+            },
+            {
+              "word": " the",
+              "start": 133.766,
+              "end": 133.829
+            },
+            {
+              "word": " window.",
+              "start": 133.841,
+              "end": 134.404
+            }
+          ]
+        },
+        {
+          "en": "I trust my best friend.",
+          "zh": "我信任我最好的朋友。",
+          "start": 135.536,
+          "end": 137.287,
+          "words": [
+            {
+              "word": "I",
+              "start": 135.561,
+              "end": 135.674
+            },
+            {
+              "word": " trust",
+              "start": 135.686,
+              "end": 136.099
+            },
+            {
+              "word": " my",
+              "start": 136.112,
+              "end": 136.262
+            },
+            {
+              "word": " best",
+              "start": 136.274,
+              "end": 136.624
+            },
+            {
+              "word": " friend.",
+              "start": 136.637,
+              "end": 137.137
+            }
+          ]
+        },
+        {
+          "en": "We learn about the universe at school.",
+          "zh": "我们在学校学习关于宇宙的知识。",
+          "start": 138.274,
+          "end": 140.562,
+          "words": [
+            {
+              "word": "We",
+              "start": 138.299,
+              "end": 138.412
+            },
+            {
+              "word": " learn",
+              "start": 138.424,
+              "end": 138.712
+            },
+            {
+              "word": " about",
+              "start": 138.725,
+              "end": 139.037
+            },
+            {
+              "word": " the",
+              "start": 139.049,
+              "end": 139.137
+            },
+            {
+              "word": " universe",
+              "start": 139.15,
+              "end": 139.725
+            },
+            {
+              "word": " at",
+              "start": 139.737,
+              "end": 139.875
+            },
+            {
+              "word": " school.",
+              "start": 139.887,
+              "end": 140.412
+            }
+          ]
+        },
+        {
+          "en": "The total number of students is 40.",
+          "zh": "学生的总数是40名。",
+          "start": 141.54,
+          "end": 144.053,
+          "words": [
+            {
+              "word": "The",
+              "start": 141.565,
+              "end": 141.678
+            },
+            {
+              "word": " total",
+              "start": 141.69,
+              "end": 142.078
+            },
+            {
+              "word": " number",
+              "start": 142.09,
+              "end": 142.378
+            },
+            {
+              "word": " of",
+              "start": 142.391,
+              "end": 142.49
+            },
+            {
+              "word": " students",
+              "start": 142.503,
+              "end": 143.128
+            },
+            {
+              "word": " is",
+              "start": 143.141,
+              "end": 143.34
+            },
+            {
+              "word": " 40.",
+              "start": 143.353,
+              "end": 143.903
+            }
+          ]
+        },
+        {
+          "en": "Tofu is good for our health.",
+          "zh": "豆腐对我们的健康有好处。",
+          "start": 145.009,
+          "end": 147.084,
+          "words": [
+            {
+              "word": "Tofu",
+              "start": 145.034,
+              "end": 145.584
+            },
+            {
+              "word": " is",
+              "start": 145.596,
+              "end": 145.784
+            },
+            {
+              "word": " good",
+              "start": 145.797,
+              "end": 146.059
+            },
+            {
+              "word": " for",
+              "start": 146.071,
+              "end": 146.234
+            },
+            {
+              "word": " our",
+              "start": 146.246,
+              "end": 146.397
+            },
+            {
+              "word": " health.",
+              "start": 146.409,
+              "end": 146.934
+            }
+          ]
+        },
+        {
+          "en": "His brother studies in a big university.",
+          "zh": "他的哥哥在一所大学里学习。",
+          "start": 148.072,
+          "end": 150.785,
+          "words": [
+            {
+              "word": "His",
+              "start": 148.097,
+              "end": 148.285
+            },
+            {
+              "word": " brother",
+              "start": 148.298,
+              "end": 148.648
+            },
+            {
+              "word": " studies",
+              "start": 148.66,
+              "end": 149.222
+            },
+            {
+              "word": " in",
+              "start": 149.235,
+              "end": 149.385
+            },
+            {
+              "word": " a",
+              "start": 149.398,
+              "end": 149.485
+            },
+            {
+              "word": " big",
+              "start": 149.498,
+              "end": 149.735
+            },
+            {
+              "word": " university.",
+              "start": 149.748,
+              "end": 150.635
+            }
+          ]
+        },
+        {
+          "en": "You can't go out unless you finish homework.",
+          "zh": "除非你完成作业，否则不能出去。",
+          "start": 151.77,
+          "end": 154.395,
+          "words": [
+            {
+              "word": "You",
+              "start": 151.795,
+              "end": 151.908
+            },
+            {
+              "word": " can't",
+              "start": 151.92,
+              "end": 152.233
+            },
+            {
+              "word": " go",
+              "start": 152.245,
+              "end": 152.42
+            },
+            {
+              "word": " out",
+              "start": 152.433,
+              "end": 152.758
+            },
+            {
+              "word": " unless",
+              "start": 152.77,
+              "end": 153.095
+            },
+            {
+              "word": " you",
+              "start": 153.108,
+              "end": 153.208
+            },
+            {
+              "word": " finish",
+              "start": 153.22,
+              "end": 153.545
+            },
+            {
+              "word": " homework.",
+              "start": 153.558,
+              "end": 154.245
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "knowledge": [],
+  "voice": "en-GB-SoniaNeural",
+  "audioSource": "synthesized",
+  "duration": 155.26
+}
